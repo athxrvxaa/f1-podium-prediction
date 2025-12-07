@@ -1,0 +1,347 @@
+season,position,driver_code,driver_name,nationality,team,points
+2010,1,VET,Sebastian Vettel,GER,RBR Renault,256.0
+2010,2,ALO,Fernando Alonso,ESP,Ferrari,252.0
+2010,3,WEB,Mark Webber,AUS,RBR Renault,242.0
+2010,4,HAM,Lewis Hamilton,GBR,McLaren Mercedes,240.0
+2010,5,BUT,Jenson Button,GBR,McLaren Mercedes,214.0
+2010,6,MAS,Felipe Massa,BRA,Ferrari,144.0
+2010,7,ROS,Nico Rosberg,GER,Mercedes,142.0
+2010,8,KUB,Robert Kubica,POL,Renault,136.0
+2010,9,MSC,Michael Schumacher,GER,Mercedes,72.0
+2010,10,BAR,Rubens Barrichello,BRA,Williams Cosworth,47.0
+2010,11,SUT,Adrian Sutil,GER,Force India Mercedes,47.0
+2010,12,KOB,Kamui Kobayashi,JPN,Sauber Ferrari,32.0
+2010,13,PET,Vitaly Petrov,RUS,Renault,27.0
+2010,14,HUL,Nico Hulkenberg,GER,Williams Cosworth,22.0
+2010,15,LIU,Vitantonio Liuzzi,ITA,Force India Mercedes,21.0
+2010,16,BUE,Sebastien Buemi,SUI,STR Ferrari,8.0
+2010,17,DLR,Pedrode la Rosa,ESP,Sauber Ferrari,6.0
+2010,18,HEI,Nick Heidfeld,GER,Sauber Ferrari,6.0
+2010,19,ALG,Jaime Alguersuari,ESP,STR Ferrari,5.0
+2010,20,KOV,Heikki Kovalainen,FIN,Lotus Cosworth,0.0
+2010,21,TRU,Jarno Trulli,ITA,Lotus Cosworth,0.0
+2010,22,CHD,Karun Chandhok,IND,HRT Cosworth,0.0
+2010,23,SEN,Bruno Senna,BRA,HRT Cosworth,0.0
+2010,24,DIG,Lucasdi Grassi,BRA,Virgin Cosworth,0.0
+2010,25,GLO,Timo Glock,GER,Virgin Cosworth,0.0
+2010,26,YAM,Sakon Yamamoto,JPN,HRT Cosworth,0.0
+2010,27,KLI,Christian Klien,AUT,HRT Cosworth,0.0
+2011,1,VET,Sebastian Vettel,GER,Red Bull Racing Renault,392.0
+2011,2,BUT,Jenson Button,GBR,McLaren Mercedes,270.0
+2011,3,WEB,Mark Webber,AUS,Red Bull Racing Renault,258.0
+2011,4,ALO,Fernando Alonso,ESP,Ferrari,257.0
+2011,5,HAM,Lewis Hamilton,GBR,McLaren Mercedes,227.0
+2011,6,MAS,Felipe Massa,BRA,Ferrari,118.0
+2011,7,ROS,Nico Rosberg,GER,Mercedes,89.0
+2011,8,MSC,Michael Schumacher,GER,Mercedes,76.0
+2011,9,SUT,Adrian Sutil,GER,Force India Mercedes,42.0
+2011,10,PET,Vitaly Petrov,RUS,Renault,37.0
+2011,11,HEI,Nick Heidfeld,GER,Renault,34.0
+2011,12,KOB,Kamui Kobayashi,JPN,Sauber Ferrari,30.0
+2011,13,DIR,Pauldi Resta,GBR,Force India Mercedes,27.0
+2011,14,ALG,Jaime Alguersuari,ESP,STR Ferrari,26.0
+2011,15,BUE,Sebastien Buemi,SUI,STR Ferrari,15.0
+2011,16,PER,Sergio Perez,MEX,Sauber Ferrari,14.0
+2011,17,BAR,Rubens Barrichello,BRA,Williams Cosworth,4.0
+2011,18,SEN,Bruno Senna,BRA,Renault,2.0
+2011,19,MAL,Pastor Maldonado,VEN,Williams Cosworth,1.0
+2011,20,DLR,Pedrode la Rosa,ESP,Sauber Ferrari,0.0
+2011,21,TRU,Jarno Trulli,ITA,Lotus Renault,0.0
+2011,22,KOV,Heikki Kovalainen,FIN,Lotus Renault,0.0
+2011,23,LIU,Vitantonio Liuzzi,ITA,HRT Cosworth,0.0
+2011,24,DAM,Jeromed'Ambrosio,BEL,Virgin Cosworth,0.0
+2011,25,GLO,Timo Glock,GER,Virgin Cosworth,0.0
+2011,26,KAR,Narain Karthikeyan,IND,HRT Cosworth,0.0
+2011,27,RIC,Daniel Ricciardo,AUS,HRT Cosworth,0.0
+2011,28,CHD,Karun Chandhok,IND,Lotus Renault,0.0
+2012,1,VET,Sebastian Vettel,GER,Red Bull Racing Renault,281.0
+2012,2,ALO,Fernando Alonso,ESP,Ferrari,278.0
+2012,3,RAI,Kimi Räikkönen,FIN,Lotus Renault,207.0
+2012,4,HAM,Lewis Hamilton,GBR,McLaren Mercedes,190.0
+2012,5,BUT,Jenson Button,GBR,McLaren Mercedes,188.0
+2012,6,WEB,Mark Webber,AUS,Red Bull Racing Renault,179.0
+2012,7,MAS,Felipe Massa,BRA,Ferrari,122.0
+2012,8,GRO,Romain Grosjean,FRA,Lotus Renault,96.0
+2012,9,ROS,Nico Rosberg,GER,Mercedes,93.0
+2012,10,PER,Sergio Perez,MEX,Sauber Ferrari,66.0
+2012,11,HUL,Nico Hulkenberg,GER,Force India Mercedes,63.0
+2012,12,KOB,Kamui Kobayashi,JPN,Sauber Ferrari,60.0
+2012,13,MSC,Michael Schumacher,GER,Mercedes,49.0
+2012,14,DIR,Pauldi Resta,GBR,Force India Mercedes,46.0
+2012,15,MAL,Pastor Maldonado,VEN,Williams Renault,45.0
+2012,16,SEN,Bruno Senna,BRA,Williams Renault,31.0
+2012,17,VER,Jean-Eric Vergne,FRA,STR Ferrari,16.0
+2012,18,RIC,Daniel Ricciardo,AUS,STR Ferrari,10.0
+2012,19,PET,Vitaly Petrov,RUS,Caterham Renault,0.0
+2012,20,GLO,Timo Glock,GER,Marussia Cosworth,0.0
+2012,21,PIC,Charles Pic,FRA,Marussia Cosworth,0.0
+2012,22,KOV,Heikki Kovalainen,FIN,Caterham Renault,0.0
+2012,23,DAM,Jeromed'Ambrosio,BEL,Lotus Renault,0.0
+2012,24,KAR,Narain Karthikeyan,IND,HRT Cosworth,0.0
+2012,25,DLR,Pedrode la Rosa,ESP,HRT Cosworth,0.0
+2013,1,VET,Sebastian Vettel,GER,Red Bull Racing Renault,397.0
+2013,2,ALO,Fernando Alonso,ESP,Ferrari,242.0
+2013,3,WEB,Mark Webber,AUS,Red Bull Racing Renault,199.0
+2013,4,HAM,Lewis Hamilton,GBR,Mercedes,189.0
+2013,5,RAI,Kimi Räikkönen,FIN,Lotus Renault,183.0
+2013,6,ROS,Nico Rosberg,GER,Mercedes,171.0
+2013,7,GRO,Romain Grosjean,FRA,Lotus Renault,132.0
+2013,8,MAS,Felipe Massa,BRA,Ferrari,112.0
+2013,9,BUT,Jenson Button,GBR,McLaren Mercedes,73.0
+2013,10,HUL,Nico Hulkenberg,GER,Sauber Ferrari,51.0
+2013,11,PER,Sergio Perez,MEX,McLaren Mercedes,49.0
+2013,12,DIR,Pauldi Resta,GBR,Force India Mercedes,48.0
+2013,13,SUT,Adrian Sutil,GER,Force India Mercedes,29.0
+2013,14,RIC,Daniel Ricciardo,AUS,STR Ferrari,20.0
+2013,15,VER,Jean-Eric Vergne,FRA,STR Ferrari,13.0
+2013,16,GUT,Esteban Gutierrez,MEX,Sauber Ferrari,6.0
+2013,17,BOT,Valtteri Bottas,FIN,Williams Renault,4.0
+2013,18,MAL,Pastor Maldonado,VEN,Williams Renault,1.0
+2013,19,BIA,Jules Bianchi,FRA,Marussia Cosworth,0.0
+2013,20,PIC,Charles Pic,FRA,Caterham Renault,0.0
+2013,21,KOV,Heikki Kovalainen,FIN,Lotus Renault,0.0
+2013,22,VDG,Giedovan der Garde,NED,Caterham Renault,0.0
+2013,23,CHI,Max Chilton,GBR,Marussia Cosworth,0.0
+2014,1,HAM,Lewis Hamilton,GBR,Mercedes,384.0
+2014,2,ROS,Nico Rosberg,GER,Mercedes,317.0
+2014,3,RIC,Daniel Ricciardo,AUS,Red Bull Racing Renault,238.0
+2014,4,BOT,Valtteri Bottas,FIN,Williams Mercedes,186.0
+2014,5,VET,Sebastian Vettel,GER,Red Bull Racing Renault,167.0
+2014,6,ALO,Fernando Alonso,ESP,Ferrari,161.0
+2014,7,MAS,Felipe Massa,BRA,Williams Mercedes,134.0
+2014,8,BUT,Jenson Button,GBR,McLaren Mercedes,126.0
+2014,9,HUL,Nico Hulkenberg,GER,Force India Mercedes,96.0
+2014,10,PER,Sergio Perez,MEX,Force India Mercedes,59.0
+2014,11,MAG,Kevin Magnussen,DEN,McLaren Mercedes,55.0
+2014,12,RAI,Kimi Räikkönen,FIN,Ferrari,55.0
+2014,13,VER,Jean-Eric Vergne,FRA,STR Renault,22.0
+2014,14,GRO,Romain Grosjean,FRA,Lotus Renault,8.0
+2014,15,KVY,Daniil Kvyat,RUS,STR Renault,8.0
+2014,16,MAL,Pastor Maldonado,VEN,Lotus Renault,2.0
+2014,17,BIA,Jules Bianchi,FRA,Marussia Ferrari,2.0
+2014,18,SUT,Adrian Sutil,GER,Sauber Ferrari,0.0
+2014,19,ERI,Marcus Ericsson,SWE,Caterham Renault,0.0
+2014,20,GUT,Esteban Gutierrez,MEX,Sauber Ferrari,0.0
+2014,21,CHI,Max Chilton,GBR,Marussia Ferrari,0.0
+2014,22,KOB,Kamui Kobayashi,JPN,Caterham Renault,0.0
+2014,23,STE,Will Stevens,GBR,Caterham Renault,0.0
+2015,1,HAM,Lewis Hamilton,GBR,Mercedes,381.0
+2015,2,ROS,Nico Rosberg,GER,Mercedes,322.0
+2015,3,VET,Sebastian Vettel,GER,Ferrari,278.0
+2015,4,RAI,Kimi Räikkönen,FIN,Ferrari,150.0
+2015,5,BOT,Valtteri Bottas,FIN,Williams Mercedes,136.0
+2015,6,MAS,Felipe Massa,BRA,Williams Mercedes,121.0
+2015,7,KVY,Daniil Kvyat,RUS,Red Bull Racing Renault,95.0
+2015,8,RIC,Daniel Ricciardo,AUS,Red Bull Racing Renault,92.0
+2015,9,PER,Sergio Perez,MEX,Force India Mercedes,78.0
+2015,10,HUL,Nico Hulkenberg,GER,Force India Mercedes,58.0
+2015,11,GRO,Romain Grosjean,FRA,Lotus Mercedes,51.0
+2015,12,VER,Max Verstappen,NED,STR Renault,49.0
+2015,13,NAS,Felipe Nasr,BRA,Sauber Ferrari,27.0
+2015,14,MAL,Pastor Maldonado,VEN,Lotus Mercedes,27.0
+2015,15,SAI,Carlos Sainz,ESP,STR Renault,18.0
+2015,16,BUT,Jenson Button,GBR,McLaren Honda,16.0
+2015,17,ALO,Fernando Alonso,ESP,McLaren Honda,11.0
+2015,18,ERI,Marcus Ericsson,SWE,Sauber Ferrari,9.0
+2015,19,MER,Roberto Merhi,ESP,Marussia Ferrari,0.0
+2015,20,RSI,Alexander Rossi,USA,Marussia Ferrari,0.0
+2015,21,STE,Will Stevens,GBR,Marussia Ferrari,0.0
+2016,1,ROS,Nico Rosberg,GER,Mercedes,385.0
+2016,2,HAM,Lewis Hamilton,GBR,Mercedes,380.0
+2016,3,RIC,Daniel Ricciardo,AUS,Red Bull Racing TAG Heuer,256.0
+2016,4,VET,Sebastian Vettel,GER,Ferrari,212.0
+2016,5,VER,Max Verstappen,NED,Red Bull Racing TAG Heuer,204.0
+2016,6,RAI,Kimi Räikkönen,FIN,Ferrari,186.0
+2016,7,PER,Sergio Perez,MEX,Force India Mercedes,101.0
+2016,8,BOT,Valtteri Bottas,FIN,Williams Mercedes,85.0
+2016,9,HUL,Nico Hulkenberg,GER,Force India Mercedes,72.0
+2016,10,ALO,Fernando Alonso,ESP,McLaren Honda,54.0
+2016,11,MAS,Felipe Massa,BRA,Williams Mercedes,53.0
+2016,12,SAI,Carlos Sainz,ESP,Toro Rosso Ferrari,46.0
+2016,13,GRO,Romain Grosjean,FRA,Haas Ferrari,29.0
+2016,14,KVY,Daniil Kvyat,RUS,Toro Rosso Ferrari,25.0
+2016,15,BUT,Jenson Button,GBR,McLaren Honda,21.0
+2016,16,MAG,Kevin Magnussen,DEN,Renault,7.0
+2016,17,NAS,Felipe Nasr,BRA,Sauber Ferrari,2.0
+2016,18,PAL,Jolyon Palmer,GBR,Renault,1.0
+2016,19,WEH,Pascal Wehrlein,GER,MRT Mercedes,1.0
+2016,20,VAN,Stoffel Vandoorne,BEL,McLaren Honda,1.0
+2016,21,GUT,Esteban Gutierrez,MEX,Haas Ferrari,0.0
+2016,22,ERI,Marcus Ericsson,SWE,Sauber Ferrari,0.0
+2016,23,OCO,Esteban Ocon,FRA,MRT Mercedes,0.0
+2016,24,HAR,Rio Haryanto,INA,MRT Mercedes,0.0
+2017,1,HAM,Lewis Hamilton,GBR,Mercedes,363.0
+2017,2,VET,Sebastian Vettel,GER,Ferrari,317.0
+2017,3,BOT,Valtteri Bottas,FIN,Mercedes,305.0
+2017,4,RAI,Kimi Räikkönen,FIN,Ferrari,205.0
+2017,5,RIC,Daniel Ricciardo,AUS,Red Bull Racing TAG Heuer,200.0
+2017,6,VER,Max Verstappen,NED,Red Bull Racing TAG Heuer,168.0
+2017,7,PER,Sergio Perez,MEX,Force India Mercedes,100.0
+2017,8,OCO,Esteban Ocon,FRA,Force India Mercedes,87.0
+2017,9,SAI,Carlos Sainz,ESP,Renault,54.0
+2017,10,HUL,Nico Hulkenberg,GER,Renault,43.0
+2017,11,MAS,Felipe Massa,BRA,Williams Mercedes,43.0
+2017,12,STR,Lance Stroll,CAN,Williams Mercedes,40.0
+2017,13,GRO,Romain Grosjean,FRA,Haas Ferrari,28.0
+2017,14,MAG,Kevin Magnussen,DEN,Haas Ferrari,19.0
+2017,15,ALO,Fernando Alonso,ESP,McLaren Honda,17.0
+2017,16,VAN,Stoffel Vandoorne,BEL,McLaren Honda,13.0
+2017,17,PAL,Jolyon Palmer,GBR,Renault,8.0
+2017,18,WEH,Pascal Wehrlein,GER,Sauber Ferrari,5.0
+2017,19,KVY,Daniil Kvyat,RUS,Toro Rosso,5.0
+2017,20,ERI,Marcus Ericsson,SWE,Sauber Ferrari,0.0
+2017,21,GAS,Pierre Gasly,FRA,Toro Rosso,0.0
+2017,22,GIO,Antonio Giovinazzi,ITA,Sauber Ferrari,0.0
+2017,23,HAR,Brendon Hartley,NZL,Toro Rosso,0.0
+2018,1,HAM,Lewis Hamilton,GBR,Mercedes,408.0
+2018,2,VET,Sebastian Vettel,GER,Ferrari,320.0
+2018,3,RAI,Kimi Räikkönen,FIN,Ferrari,251.0
+2018,4,VER,Max Verstappen,NED,Red Bull Racing TAG Heuer,249.0
+2018,5,BOT,Valtteri Bottas,FIN,Mercedes,247.0
+2018,6,RIC,Daniel Ricciardo,AUS,Red Bull Racing TAG Heuer,170.0
+2018,7,HUL,Nico Hulkenberg,GER,Renault,69.0
+2018,8,PER,Sergio Perez,MEX,Force India Mercedes,62.0
+2018,9,MAG,Kevin Magnussen,DEN,Haas Ferrari,56.0
+2018,10,SAI,Carlos Sainz,ESP,Renault,53.0
+2018,11,ALO,Fernando Alonso,ESP,McLaren Renault,50.0
+2018,12,OCO,Esteban Ocon,FRA,Force India Mercedes,49.0
+2018,13,LEC,Charles Leclerc,MON,Sauber Ferrari,39.0
+2018,14,GRO,Romain Grosjean,FRA,Haas Ferrari,37.0
+2018,15,GAS,Pierre Gasly,FRA,Scuderia Toro Rosso Honda,29.0
+2018,16,VAN,Stoffel Vandoorne,BEL,McLaren Renault,12.0
+2018,17,ERI,Marcus Ericsson,SWE,Sauber Ferrari,9.0
+2018,18,STR,Lance Stroll,CAN,Williams Mercedes,6.0
+2018,19,HAR,Brendon Hartley,NZL,Scuderia Toro Rosso Honda,4.0
+2018,20,SIR,Sergey Sirotkin,RUS,Williams Mercedes,1.0
+2019,1,HAM,Lewis Hamilton,GBR,Mercedes,413.0
+2019,2,BOT,Valtteri Bottas,FIN,Mercedes,326.0
+2019,3,VER,Max Verstappen,NED,Red Bull Racing Honda,278.0
+2019,4,LEC,Charles Leclerc,MON,Ferrari,264.0
+2019,5,VET,Sebastian Vettel,GER,Ferrari,240.0
+2019,6,SAI,Carlos Sainz,ESP,McLaren Renault,96.0
+2019,7,GAS,Pierre Gasly,FRA,Scuderia Toro Rosso Honda,95.0
+2019,8,ALB,Alexander Albon,THA,Red Bull Racing Honda,92.0
+2019,9,RIC,Daniel Ricciardo,AUS,Renault,54.0
+2019,10,PER,Sergio Perez,MEX,Racing Point BWT Mercedes,52.0
+2019,11,NOR,Lando Norris,GBR,McLaren Renault,49.0
+2019,12,RAI,Kimi Räikkönen,FIN,Alfa Romeo Racing Ferrari,43.0
+2019,13,KVY,Daniil Kvyat,RUS,Scuderia Toro Rosso Honda,37.0
+2019,14,HUL,Nico Hulkenberg,GER,Renault,37.0
+2019,15,STR,Lance Stroll,CAN,Racing Point BWT Mercedes,21.0
+2019,16,MAG,Kevin Magnussen,DEN,Haas Ferrari,20.0
+2019,17,GIO,Antonio Giovinazzi,ITA,Alfa Romeo Racing Ferrari,14.0
+2019,18,GRO,Romain Grosjean,FRA,Haas Ferrari,8.0
+2019,19,KUB,Robert Kubica,POL,Williams Mercedes,1.0
+2019,20,RUS,George Russell,GBR,Williams Mercedes,0.0
+2020,1,HAM,Lewis Hamilton,GBR,Mercedes,347.0
+2020,2,BOT,Valtteri Bottas,FIN,Mercedes,223.0
+2020,3,VER,Max Verstappen,NED,Red Bull Racing Honda,214.0
+2020,4,PER,Sergio Perez,MEX,Racing Point BWT Mercedes,125.0
+2020,5,RIC,Daniel Ricciardo,AUS,Renault,119.0
+2020,6,SAI,Carlos Sainz,ESP,McLaren Renault,105.0
+2020,7,ALB,Alexander Albon,THA,Red Bull Racing Honda,105.0
+2020,8,LEC,Charles Leclerc,MON,Ferrari,98.0
+2020,9,NOR,Lando Norris,GBR,McLaren Renault,97.0
+2020,10,GAS,Pierre Gasly,FRA,AlphaTauri Honda,75.0
+2020,11,STR,Lance Stroll,CAN,Racing Point BWT Mercedes,75.0
+2020,12,OCO,Esteban Ocon,FRA,Renault,62.0
+2020,13,VET,Sebastian Vettel,GER,Ferrari,33.0
+2020,14,KVY,Daniil Kvyat,RUS,AlphaTauri Honda,32.0
+2020,15,HUL,Nico Hulkenberg,GER,Racing Point BWT Mercedes,10.0
+2020,16,RAI,Kimi Räikkönen,FIN,Alfa Romeo Racing Ferrari,4.0
+2020,17,GIO,Antonio Giovinazzi,ITA,Alfa Romeo Racing Ferrari,4.0
+2020,18,RUS,George Russell,GBR,Williams Mercedes,3.0
+2020,19,GRO,Romain Grosjean,FRA,Haas Ferrari,2.0
+2020,20,MAG,Kevin Magnussen,DEN,Haas Ferrari,1.0
+2020,21,LAT,Nicholas Latifi,CAN,Williams Mercedes,0.0
+2020,22,AIT,Jack Aitken,GBR,Williams Mercedes,0.0
+2020,23,FIT,Pietro Fittipaldi,BRA,Haas Ferrari,0.0
+2021,1,VER,Max Verstappen,NED,Red Bull Racing Honda,395.5
+2021,2,HAM,Lewis Hamilton,GBR,Mercedes,387.5
+2021,3,BOT,Valtteri Bottas,FIN,Mercedes,226.0
+2021,4,PER,Sergio Perez,MEX,Red Bull Racing Honda,190.0
+2021,5,SAI,Carlos Sainz,ESP,Ferrari,164.5
+2021,6,NOR,Lando Norris,GBR,McLaren Mercedes,160.0
+2021,7,LEC,Charles Leclerc,MON,Ferrari,159.0
+2021,8,RIC,Daniel Ricciardo,AUS,McLaren Mercedes,115.0
+2021,9,GAS,Pierre Gasly,FRA,AlphaTauri Honda,110.0
+2021,10,ALO,Fernando Alonso,ESP,Alpine Renault,81.0
+2021,11,OCO,Esteban Ocon,FRA,Alpine Renault,74.0
+2021,12,VET,Sebastian Vettel,GER,Aston Martin Mercedes,43.0
+2021,13,STR,Lance Stroll,CAN,Aston Martin Mercedes,34.0
+2021,14,TSU,Yuki Tsunoda,JPN,AlphaTauri Honda,32.0
+2021,15,RUS,George Russell,GBR,Williams Mercedes,16.0
+2021,16,RAI,Kimi Räikkönen,FIN,Alfa Romeo Racing Ferrari,10.0
+2021,17,LAT,Nicholas Latifi,CAN,Williams Mercedes,7.0
+2021,18,GIO,Antonio Giovinazzi,ITA,Alfa Romeo Racing Ferrari,3.0
+2021,19,MSC,Mick Schumacher,GER,Haas Ferrari,0.0
+2021,20,KUB,Robert Kubica,POL,Alfa Romeo Racing Ferrari,0.0
+2021,21,MAZ,Nikita Mazepin,RAF,Haas Ferrari,0.0
+2022,1,VER,Max Verstappen,NED,Red Bull Racing RBPT,454.0
+2022,2,LEC,Charles Leclerc,MON,Ferrari,308.0
+2022,3,PER,Sergio Perez,MEX,Red Bull Racing RBPT,305.0
+2022,4,RUS,George Russell,GBR,Mercedes,275.0
+2022,5,SAI,Carlos Sainz,ESP,Ferrari,246.0
+2022,6,HAM,Lewis Hamilton,GBR,Mercedes,240.0
+2022,7,NOR,Lando Norris,GBR,McLaren Mercedes,122.0
+2022,8,OCO,Esteban Ocon,FRA,Alpine Renault,92.0
+2022,9,ALO,Fernando Alonso,ESP,Alpine Renault,81.0
+2022,10,BOT,Valtteri Bottas,FIN,Alfa Romeo Ferrari,49.0
+2022,11,RIC,Daniel Ricciardo,AUS,McLaren Mercedes,37.0
+2022,12,VET,Sebastian Vettel,GER,Aston Martin Aramco Mercedes,37.0
+2022,13,MAG,Kevin Magnussen,DEN,Haas Ferrari,25.0
+2022,14,GAS,Pierre Gasly,FRA,AlphaTauri RBPT,23.0
+2022,15,STR,Lance Stroll,CAN,Aston Martin Aramco Mercedes,18.0
+2022,16,MSC,Mick Schumacher,GER,Haas Ferrari,12.0
+2022,17,TSU,Yuki Tsunoda,JPN,AlphaTauri RBPT,12.0
+2022,18,ZHO,Zhou Guanyu,CHN,Alfa Romeo Ferrari,6.0
+2022,19,ALB,Alexander Albon,THA,Williams Mercedes,4.0
+2022,20,LAT,Nicholas Latifi,CAN,Williams Mercedes,2.0
+2022,21,DEV,Nyck De Vries,NED,Williams Mercedes,2.0
+2022,22,HUL,Nico Hulkenberg,GER,Aston Martin Aramco Mercedes,0.0
+2023,1,VER,Max Verstappen,NED,Red Bull Racing Honda RBPT,575.0
+2023,2,PER,Sergio Perez,MEX,Red Bull Racing Honda RBPT,285.0
+2023,3,HAM,Lewis Hamilton,GBR,Mercedes,234.0
+2023,4,ALO,Fernando Alonso,ESP,Aston Martin Aramco Mercedes,206.0
+2023,5,LEC,Charles Leclerc,MON,Ferrari,206.0
+2023,6,NOR,Lando Norris,GBR,McLaren Mercedes,205.0
+2023,7,SAI,Carlos Sainz,ESP,Ferrari,200.0
+2023,8,RUS,George Russell,GBR,Mercedes,175.0
+2023,9,PIA,Oscar Piastri,AUS,McLaren Mercedes,97.0
+2023,10,STR,Lance Stroll,CAN,Aston Martin Aramco Mercedes,74.0
+2023,11,GAS,Pierre Gasly,FRA,Alpine Renault,62.0
+2023,12,OCO,Esteban Ocon,FRA,Alpine Renault,58.0
+2023,13,ALB,Alexander Albon,THA,Williams Mercedes,27.0
+2023,14,TSU,Yuki Tsunoda,JPN,AlphaTauri Honda RBPT,17.0
+2023,15,BOT,Valtteri Bottas,FIN,Alfa Romeo Ferrari,10.0
+2023,16,HUL,Nico Hulkenberg,GER,Haas Ferrari,9.0
+2023,17,RIC,Daniel Ricciardo,AUS,AlphaTauri Honda RBPT,6.0
+2023,18,ZHO,Zhou Guanyu,CHN,Alfa Romeo Ferrari,6.0
+2023,19,MAG,Kevin Magnussen,DEN,Haas Ferrari,3.0
+2023,20,LAW,Liam Lawson,NZL,AlphaTauri Honda RBPT,2.0
+2023,21,SAR,Logan Sargeant,USA,Williams Mercedes,1.0
+2023,22,DEV,Nyck De Vries,NED,AlphaTauri Honda RBPT,0.0
+2024,1,VER,Max Verstappen,NED,Red Bull Racing Honda RBPT,437.0
+2024,2,NOR,Lando Norris,GBR,McLaren Mercedes,374.0
+2024,3,LEC,Charles Leclerc,MON,Ferrari,356.0
+2024,4,PIA,Oscar Piastri,AUS,McLaren Mercedes,292.0
+2024,5,SAI,Carlos Sainz,ESP,Ferrari,290.0
+2024,6,RUS,George Russell,GBR,Mercedes,245.0
+2024,7,HAM,Lewis Hamilton,GBR,Mercedes,223.0
+2024,8,PER,Sergio Perez,MEX,Red Bull Racing Honda RBPT,152.0
+2024,9,ALO,Fernando Alonso,ESP,Aston Martin Aramco Mercedes,70.0
+2024,10,GAS,Pierre Gasly,FRA,Alpine Renault,42.0
+2024,11,HUL,Nico Hulkenberg,GER,Haas Ferrari,41.0
+2024,12,TSU,Yuki Tsunoda,JPN,RB Honda RBPT,30.0
+2024,13,STR,Lance Stroll,CAN,Aston Martin Aramco Mercedes,24.0
+2024,14,OCO,Esteban Ocon,FRA,Alpine Renault,23.0
+2024,15,MAG,Kevin Magnussen,DEN,Haas Ferrari,16.0
+2024,16,ALB,Alexander Albon,THA,Williams Mercedes,12.0
+2024,17,RIC,Daniel Ricciardo,AUS,RB Honda RBPT,12.0
+2024,18,BEA,Oliver Bearman,GBR,Haas Ferrari,7.0
+2024,19,COL,Franco Colapinto,ARG,Williams Mercedes,5.0
+2024,20,ZHO,Zhou Guanyu,CHN,Kick Sauber Ferrari,4.0
+2024,21,LAW,Liam Lawson,NZL,RB Honda RBPT,4.0
+2024,22,BOT,Valtteri Bottas,FIN,Kick Sauber Ferrari,0.0
+2024,23,SAR,Logan Sargeant,USA,Williams Mercedes,0.0
+2024,24,DOO,Jack Doohan,AUS,Alpine Renault,0.0

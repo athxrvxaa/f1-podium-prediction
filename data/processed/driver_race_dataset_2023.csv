@@ -1,0 +1,389 @@
+season,round,race_name,race_date,race_id,race_slug,position_text,position,car_number,driver_code,driver_name,team,laps,time_retired,points,is_winner,races_before,wins_before,points_before,team_points_before,avg_finish_last_3
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,57,1:33:56.736,25.0,1,0,0,0.0,0.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,2,2.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,57,+11.987s,18.0,0,0,1,25.0,25.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,3,3.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,57,+38.637s,15.0,0,0,0,18.0,43.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,4,4.0,55,SAI,Carlos Sainz,Ferrari,57,+48.052s,12.0,0,0,0,15.0,15.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,5,5.0,44,HAM,Lewis Hamilton,Mercedes,57,+50.977s,10.0,0,0,0,12.0,12.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,6,6.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,57,+54.502s,8.0,0,0,0,10.0,10.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,7,7.0,63,RUS,George Russell,Mercedes,57,+55.873s,6.0,0,0,0,8.0,23.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,8,8.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,57,+72.647s,4.0,0,0,0,6.0,16.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,9,9.0,10,GAS,Pierre Gasly,Alpine Renault,57,+73.753s,2.0,0,0,0,4.0,4.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,10,10.0,23,ALB,Alexander Albon,Williams Mercedes,57,+89.774s,1.0,0,0,0,2.0,2.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,11,11.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,57,+90.870s,0.0,0,0,0,1.0,1.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,12,12.0,2,SAR,Logan Sargeant,Williams Mercedes,56,+1 lap,0.0,0,0,0,0.0,0.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,56,+1 lap,0.0,0,0,0,0.0,1.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,14,14.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,56,+1 lap,0.0,0,0,0,0.0,0.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,15,15.0,27,HUL,Nico Hulkenberg,Haas Ferrari,56,+1 lap,0.0,0,0,0,0.0,0.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,16,16.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,56,+1 lap,0.0,0,0,0,0.0,0.0,
+2023,1,Flag of Bahrain Bahrain,05 Mar,bahrain,race-result,17,17.0,4,NOR,Lando Norris,McLaren Mercedes,55,+2 laps,0.0,0,0,0,0.0,4.0,
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,1,1.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,50,1:21:14.894,25.0,1,1,0,0.0,0.0,2.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,2,2.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,50,+5.355s,0.0,0,1,1,43.0,68.0,1.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,3,3.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,50,+20.728s,15.0,0,1,1,25.0,68.0,3.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,4,4.0,63,RUS,George Russell,Mercedes,50,+25.866s,12.0,0,1,0,30.0,38.0,7.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,5,5.0,44,HAM,Lewis Hamilton,Mercedes,50,+31.065s,10.0,0,1,0,18.0,28.0,5.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,6,6.0,55,SAI,Carlos Sainz,Ferrari,50,+35.876s,8.0,0,1,0,20.0,38.0,4.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,7,7.0,16,LEC,Charles Leclerc,Ferrari,50,+43.162s,6.0,0,0,0,20.0,20.0,
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,8,8.0,31,OCO,Esteban Ocon,Alpine Renault,50,+52.832s,4.0,0,0,0,6.0,26.0,
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,9,9.0,10,GAS,Pierre Gasly,Alpine Renault,50,+54.747s,2.0,0,1,0,4.0,6.0,9.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,10,10.0,20,MAG,Kevin Magnussen,Haas Ferrari,50,+64.826s,1.0,0,1,0,4.0,8.0,13.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,11,11.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,50,+67.494s,0.0,0,1,0,1.0,1.0,11.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,12,12.0,27,HUL,Nico Hulkenberg,Haas Ferrari,50,+70.588s,0.0,0,1,0,0.0,0.0,15.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,13,13.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,50,+76.060s,0.0,0,1,0,0.0,1.0,16.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,14,14.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,50,+77.478s,0.0,0,1,0,0.0,4.0,14.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,15,15.0,81,PIA,Oscar Piastri,McLaren Mercedes,50,+85.021s,0.0,0,0,0,0.0,0.0,
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,50,+86.293s,0.0,0,1,0,0.0,0.0,12.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,17,17.0,4,NOR,Lando Norris,McLaren Mercedes,50,+86.445s,0.0,0,1,0,0.0,1.0,17.0
+2023,2,Flag of Saudi Arabia Saudi Arabia,19 Mar,saudi-arabia,race-result,18,18.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,49,+1 lap,0.0,0,1,0,0.0,0.0,8.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,58,2:32:38.371,25.0,1,2,0,4.0,4.0,1.5
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,58,+0.179s,18.0,0,2,2,50.0,93.0,5.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,3,3.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,58,+0.769s,15.0,0,2,0,38.0,56.0,3.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,4,4.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,58,+3.082s,12.0,0,1,0,45.0,53.0,6.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,5,5.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,58,+3.320s,11.0,0,2,0,20.0,65.0,1.5
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,6,6.0,4,NOR,Lando Norris,McLaren Mercedes,58,+3.701s,8.0,0,2,1,54.0,104.0,17.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,7,7.0,27,HUL,Nico Hulkenberg,Haas Ferrari,58,+4.939s,6.0,0,2,0,8.0,8.0,13.5
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,8,8.0,81,PIA,Oscar Piastri,McLaren Mercedes,58,+5.382s,4.0,0,1,0,6.0,7.0,15.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,9,9.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,58,+5.713s,2.0,0,2,0,4.0,12.0,14.5
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,10,10.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,58,+6.052s,1.0,0,2,0,2.0,6.0,11.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,11,11.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,58,+6.513s,0.0,0,2,0,1.0,1.0,13.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,12,12.0,55,SAI,Carlos Sainz,Ferrari,58,+6.594s,0.0,0,2,0,4.0,6.0,5.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,13,13.0,10,GAS,Pierre Gasly,Alpine Renault,56,DNF,0.0,0,2,0,20.0,26.0,9.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,14,14.0,31,OCO,Esteban Ocon,Alpine Renault,56,DNF,0.0,0,1,0,4.0,8.0,8.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,15,15.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,56,DNF,0.0,0,2,0,4.0,8.0,14.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,56,DNF,0.0,0,2,0,0.0,1.0,14.0
+2023,3,Flag of Australia Australia,02 Apr,australia,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,52,DNF,0.0,0,2,0,0.0,1.0,11.5
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,1,1.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,51,1:32:42.436,25.0,1,3,0,1.0,7.0,2.6666666666666665
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,2,2.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,51,+2.137s,18.0,0,3,2,79.0,129.0,1.3333333333333333
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,51,+21.217s,15.0,0,1,2,68.0,147.0,7.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,4,4.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,51,+22.024s,12.0,0,3,0,21.0,41.0,3.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,5,5.0,55,SAI,Carlos Sainz,Ferrari,51,+45.491s,10.0,0,3,0,57.0,77.0,7.333333333333333
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,6,6.0,44,HAM,Lewis Hamilton,Mercedes,51,+46.145s,8.0,0,3,0,30.0,51.0,4.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,7,7.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,51,+51.617s,6.0,0,2,0,46.0,64.0,5.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,8,8.0,63,RUS,George Russell,Mercedes,51,+74.240s,5.0,0,2,0,26.0,83.0,5.5
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,9,9.0,4,NOR,Lando Norris,McLaren Mercedes,51,+80.376s,2.0,0,3,0,23.0,69.0,13.333333333333334
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,10,10.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,51,+83.862s,1.0,0,3,0,10.0,14.0,10.666666666666666
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,11,11.0,81,PIA,Oscar Piastri,McLaren Mercedes,51,+86.501s,0.0,0,2,0,2.0,2.0,11.5
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,12,12.0,23,ALB,Alexander Albon,Williams Mercedes,51,+88.623s,0.0,0,1,0,4.0,14.0,10.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,51,+89.729s,0.0,0,3,0,1.0,1.0,13.333333333333334
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,14,14.0,10,GAS,Pierre Gasly,Alpine Renault,51,+91.332s,0.0,0,3,0,1.0,7.0,10.333333333333334
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,15,15.0,31,OCO,Esteban Ocon,Alpine Renault,51,+97.794s,0.0,0,2,0,4.0,8.0,11.0
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,51,+100.943s,0.0,0,3,0,4.0,8.0,14.666666666666666
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,17,17.0,27,HUL,Nico Hulkenberg,Haas Ferrari,50,+1 lap,0.0,0,3,0,0.0,1.0,11.333333333333334
+2023,4,Flag of Azerbaijan Azerbaijan,30 Apr,azerbaijan,race-result,18,18.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,50,+1 lap,0.0,0,3,0,6.0,7.0,12.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,57,1:27:38.241,26.0,1,4,0,4.0,6.0,1.6666666666666667
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,2,2.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,57,+5.384s,18.0,0,4,3,94.0,173.0,2.3333333333333335
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,3,3.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,57,+26.305s,15.0,0,4,2,97.0,191.0,3.3333333333333335
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,4,4.0,63,RUS,George Russell,Mercedes,57,+33.229s,12.0,0,3,0,72.0,98.0,6.333333333333333
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,5,5.0,55,SAI,Carlos Sainz,Ferrari,57,+42.511s,10.0,0,4,0,35.0,81.0,7.666666666666667
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,6,6.0,44,HAM,Lewis Hamilton,Mercedes,57,+51.249s,8.0,0,4,0,40.0,61.0,4.333333333333333
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,7,7.0,16,LEC,Charles Leclerc,Ferrari,57,+52.988s,6.0,0,2,0,54.0,89.0,5.0
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,8,8.0,10,GAS,Pierre Gasly,Alpine Renault,57,+55.670s,4.0,0,4,0,27.0,67.0,12.0
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,9,9.0,31,OCO,Esteban Ocon,Alpine Renault,57,+58.123s,2.0,0,3,0,8.0,12.0,12.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,10,10.0,20,MAG,Kevin Magnussen,Haas Ferrari,57,+62.945s,1.0,0,4,0,6.0,14.0,13.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,11,11.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,57,+64.309s,0.0,0,4,0,2.0,8.0,10.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,12,12.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,57,+64.754s,0.0,0,3,0,2.0,2.0,5.666666666666667
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,13,13.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,57,+71.637s,0.0,0,4,0,26.0,98.0,15.666666666666666
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,14,14.0,23,ALB,Alexander Albon,Williams Mercedes,57,+72.861s,0.0,0,2,0,4.0,6.0,11.0
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,15,15.0,27,HUL,Nico Hulkenberg,Haas Ferrari,57,+74.950s,0.0,0,4,0,1.0,1.0,12.0
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,16,16.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,57,+78.440s,0.0,0,3,0,6.0,8.0,12.666666666666666
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,17,17.0,4,NOR,Lando Norris,McLaren Mercedes,57,+87.717s,0.0,0,4,0,2.0,6.0,10.666666666666666
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,18,18.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,57,+88.949s,0.0,0,3,0,10.0,14.0,14.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,19,19.0,81,PIA,Oscar Piastri,McLaren Mercedes,56,+1 lap,0.0,0,3,0,0.0,2.0,11.333333333333334
+2023,5,Flag of United States of America Miami,07 May,miami,race-result,20,20.0,2,SAR,Logan Sargeant,Williams Mercedes,56,+1 lap,0.0,0,4,0,4.0,14.0,16.0
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,78,1:48:51.980,25.0,1,5,0,0.0,1.0,1.3333333333333333
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,2,2.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,78,+27.921s,18.0,0,5,4,119.0,216.0,3.3333333333333335
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,3,3.0,31,OCO,Esteban Ocon,Alpine Renault,78,+36.990s,15.0,0,4,0,90.0,116.0,12.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,4,4.0,44,HAM,Lewis Hamilton,Mercedes,78,+39.062s,13.0,0,5,0,21.0,29.0,4.666666666666667
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,5,5.0,63,RUS,George Russell,Mercedes,78,+56.284s,10.0,0,4,0,67.0,102.0,5.333333333333333
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,6,6.0,16,LEC,Charles Leclerc,Ferrari,78,+61.890s,8.0,0,3,0,45.0,112.0,5.666666666666667
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,7,7.0,10,GAS,Pierre Gasly,Alpine Renault,78,+62.362s,6.0,0,5,0,35.0,75.0,11.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,8,8.0,55,SAI,Carlos Sainz,Ferrari,78,+63.391s,4.0,0,5,0,14.0,35.0,7.333333333333333
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,9,9.0,4,NOR,Lando Norris,McLaren Mercedes,77,+1 lap,2.0,0,5,0,44.0,79.0,10.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,10,10.0,81,PIA,Oscar Piastri,McLaren Mercedes,77,+1 lap,1.0,0,4,0,12.0,16.0,12.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,11,11.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,77,+1 lap,0.0,0,5,0,5.0,17.0,14.0
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,12,12.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,77,+1 lap,0.0,0,4,0,4.0,6.0,15.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,13,13.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,77,+1 lap,0.0,0,4,0,0.0,2.0,12.666666666666666
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,14,14.0,23,ALB,Alexander Albon,Williams Mercedes,77,+1 lap,0.0,0,3,0,2.0,6.0,12.0
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,15,15.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,76,+2 laps,0.0,0,5,0,1.0,1.0,10.333333333333334
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,16,16.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,76,+2 laps,0.0,0,5,0,2.0,2.0,2.6666666666666665
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,17,17.0,27,HUL,Nico Hulkenberg,Haas Ferrari,76,+2 laps,0.0,0,5,2,97.0,216.0,13.0
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,18,18.0,2,SAR,Logan Sargeant,Williams Mercedes,76,+2 laps,0.0,0,5,0,6.0,8.0,17.333333333333332
+2023,6,Flag of Monaco Monaco,28 May,monaco,race-result,19,19.0,20,MAG,Kevin Magnussen,Haas Ferrari,70,DNF,0.0,0,5,0,0.0,1.0,13.333333333333334
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,66,1:27:57.940,26.0,1,6,0,2.0,8.0,1.3333333333333333
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,66,+24.090s,18.0,0,6,5,145.0,242.0,5.333333333333333
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,3,3.0,63,RUS,George Russell,Mercedes,66,+32.389s,15.0,0,5,0,85.0,130.0,5.666666666666667
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,4,4.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,66,+35.812s,12.0,0,6,0,60.0,145.0,6.333333333333333
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,5,5.0,55,SAI,Carlos Sainz,Ferrari,66,+45.698s,10.0,0,6,2,109.0,254.0,6.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,6,6.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,66,+63.320s,8.0,0,4,0,54.0,89.0,7.666666666666667
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,7,7.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,66,+64.127s,6.0,0,6,0,34.0,124.0,3.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,8,8.0,31,OCO,Esteban Ocon,Alpine Renault,66,+69.242s,4.0,0,5,0,96.0,130.0,9.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,9,9.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,66,+71.878s,2.0,0,5,0,25.0,39.0,12.666666666666666
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,10,10.0,10,GAS,Pierre Gasly,Alpine Renault,66,+73.530s,1.0,0,6,0,4.0,8.0,9.666666666666666
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,11,11.0,16,LEC,Charles Leclerc,Ferrari,66,+74.419s,0.0,0,4,0,15.0,40.0,5.333333333333333
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,12,12.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,66,+75.416s,0.0,0,6,0,35.0,89.0,12.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,13,13.0,81,PIA,Oscar Piastri,McLaren Mercedes,65,+1 lap,0.0,0,5,0,2.0,2.0,13.333333333333334
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,14,14.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,65,+1 lap,0.0,0,5,0,5.0,17.0,15.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,15,15.0,27,HUL,Nico Hulkenberg,Haas Ferrari,65,+1 lap,0.0,0,6,0,0.0,2.0,16.333333333333332
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,16,16.0,23,ALB,Alexander Albon,Williams Mercedes,65,+1 lap,0.0,0,4,0,6.0,8.0,13.333333333333334
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,17,17.0,4,NOR,Lando Norris,McLaren Mercedes,65,+1 lap,0.0,0,6,0,1.0,1.0,11.666666666666666
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,18,18.0,20,MAG,Kevin Magnussen,Haas Ferrari,65,+1 lap,0.0,0,6,0,12.0,17.0,14.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,19,19.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,65,+1 lap,0.0,0,6,0,2.0,8.0,14.0
+2023,7,Flag of Spain Spain,04 Jun,spain,race-result,20,20.0,2,SAR,Logan Sargeant,Williams Mercedes,65,+1 lap,0.0,0,6,0,4.0,8.0,18.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,70,1:33:58.348,25.0,1,7,0,0.0,1.0,1.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,2,2.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,70,+9.570s,18.0,0,7,6,170.0,279.0,4.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,70,+14.168s,15.0,0,7,0,114.0,148.0,4.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,70,+18.648s,12.0,0,5,0,100.0,160.0,8.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,5,5.0,55,SAI,Carlos Sainz,Ferrari,70,+21.540s,10.0,0,7,0,47.0,101.0,6.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,6,6.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,70,+51.028s,9.0,0,7,0,64.0,111.0,7.333333333333333
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,7,7.0,23,ALB,Alexander Albon,Williams Mercedes,70,+60.813s,6.0,0,5,2,118.0,288.0,14.666666666666666
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,8,8.0,31,OCO,Esteban Ocon,Alpine Renault,70,+61.692s,4.0,0,6,0,7.0,7.0,6.666666666666667
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,9,9.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,70,+64.402s,2.0,0,5,0,29.0,44.0,8.333333333333334
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,10,10.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,70,+64.432s,1.0,0,7,0,36.0,150.0,14.333333333333334
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,11,11.0,81,PIA,Oscar Piastri,McLaren Mercedes,70,+65.101s,0.0,0,6,0,5.0,9.0,14.0
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,12,12.0,10,GAS,Pierre Gasly,Alpine Renault,70,+65.249s,0.0,0,7,0,5.0,17.0,8.333333333333334
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,13,13.0,4,NOR,Lando Norris,McLaren Mercedes,70,+68.363s,0.0,0,7,0,15.0,44.0,14.333333333333334
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,14,14.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,70,+73.423s,0.0,0,7,0,12.0,17.0,12.666666666666666
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,15,15.0,27,HUL,Nico Hulkenberg,Haas Ferrari,69,+1 lap,0.0,0,7,0,2.0,2.0,15.666666666666666
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,16,16.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,69,+1 lap,0.0,0,6,0,6.0,8.0,12.666666666666666
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,69,+1 lap,0.0,0,7,0,4.0,9.0,15.666666666666666
+2023,8,Flag of Canada Canada,18 Jun,canada,race-result,18,18.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,69,+1 lap,0.0,0,6,0,2.0,8.0,14.666666666666666
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,71,1:25:33.607,26.0,1,8,0,0.0,2.0,1.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,2,2.0,16,LEC,Charles Leclerc,Ferrari,71,+5.155s,18.0,0,6,7,196.0,314.0,7.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,3,3.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,71,+17.188s,15.0,0,8,0,65.0,129.0,8.666666666666666
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,4,4.0,4,NOR,Lando Norris,McLaren Mercedes,71,+26.327s,12.0,0,8,2,133.0,329.0,13.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,5,5.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,71,+30.317s,10.0,0,8,0,24.0,29.0,3.6666666666666665
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,6,6.0,55,SAI,Carlos Sainz,Ferrari,71,+31.377s,8.0,0,8,0,124.0,160.0,6.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,7,7.0,63,RUS,George Russell,Mercedes,71,+48.403s,6.0,0,6,0,72.0,137.0,4.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,8,8.0,44,HAM,Lewis Hamilton,Mercedes,71,+49.196s,4.0,0,8,0,66.0,166.0,3.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,9,9.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,71,+59.043s,2.0,0,6,0,104.0,170.0,9.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,10,10.0,10,GAS,Pierre Gasly,Alpine Renault,71,+67.667s,1.0,0,8,0,38.0,162.0,9.666666666666666
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,11,11.0,23,ALB,Alexander Albon,Williams Mercedes,71,+79.767s,0.0,0,6,0,16.0,45.0,12.333333333333334
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,12,12.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,70,+1 lap,0.0,0,7,0,7.0,7.0,12.666666666666666
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,13,13.0,2,SAR,Logan Sargeant,Williams Mercedes,70,+1 lap,0.0,0,7,0,4.0,9.0,19.333333333333332
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,14,14.0,31,OCO,Esteban Ocon,Alpine Renault,70,+1 lap,0.0,0,7,0,0.0,7.0,6.333333333333333
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,15,15.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,70,+1 lap,0.0,0,8,0,29.0,45.0,13.333333333333334
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,16,16.0,81,PIA,Oscar Piastri,McLaren Mercedes,70,+1 lap,0.0,0,7,0,5.0,9.0,11.333333333333334
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,17,17.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,70,+1 lap,0.0,0,7,0,5.0,29.0,14.666666666666666
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,18,18.0,20,MAG,Kevin Magnussen,Haas Ferrari,70,+1 lap,0.0,0,8,0,0.0,2.0,18.0
+2023,9,Flag of Austria Austria,02 Jul,austria,race-result,19,19.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,70,+1 lap,0.0,0,8,0,2.0,8.0,13.666666666666666
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,52,1:25:16.938,26.0,1,9,0,2.0,2.0,1.0
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,52,+3.798s,18.0,0,9,8,222.0,355.0,11.333333333333334
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,52,+6.783s,15.0,0,9,0,42.0,47.0,4.333333333333333
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,4,4.0,81,PIA,Oscar Piastri,McLaren Mercedes,52,+7.776s,12.0,0,8,0,119.0,185.0,13.333333333333334
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,5,5.0,63,RUS,George Russell,Mercedes,52,+11.206s,10.0,0,7,0,17.0,59.0,5.0
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,6,6.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,52,+12.882s,8.0,0,9,0,76.0,195.0,4.333333333333333
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,7,7.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,52,+17.193s,6.0,0,9,2,141.0,363.0,4.666666666666667
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,8,8.0,23,ALB,Alexander Albon,Williams Mercedes,52,+17.878s,4.0,0,7,0,130.0,168.0,11.333333333333334
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,9,9.0,16,LEC,Charles Leclerc,Ferrari,52,+18.689s,2.0,0,7,0,11.0,11.0,5.666666666666667
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,10,10.0,55,SAI,Carlos Sainz,Ferrari,52,+19.448s,1.0,0,9,0,67.0,139.0,5.333333333333333
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,11,11.0,2,SAR,Logan Sargeant,Williams Mercedes,52,+23.632s,0.0,0,8,0,73.0,140.0,17.0
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,12,12.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,52,+25.830s,0.0,0,9,0,0.0,11.0,14.666666666666666
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,13,13.0,27,HUL,Nico Hulkenberg,Haas Ferrari,52,+26.663s,0.0,0,8,0,5.0,9.0,15.666666666666666
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,14,14.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,52,+27.483s,0.0,0,7,0,6.0,8.0,8.0
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,15,15.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,52,+29.820s,0.0,0,8,0,38.0,168.0,12.333333333333334
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,16,16.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,52,+31.225s,0.0,0,9,0,4.0,9.0,15.0
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,17,17.0,21,DEV,Nyck De Vries,AlphaTauri Honda RBPT,52,+33.128s,0.0,0,8,0,2.0,2.0,16.333333333333332
+2023,10,Flag of Great Britain Great Britain,09 Jul,great-britain,race-result,18,18.0,10,GAS,Pierre Gasly,Alpine Renault,46,DNF,0.0,0,9,0,0.0,2.0,10.666666666666666
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,70,1:38:08.634,26.0,1,10,0,16.0,45.0,1.0
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,70,+33.731s,18.0,0,10,9,248.0,389.0,6.333333333333333
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,3,3.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,70,+37.603s,15.0,0,10,0,60.0,77.0,5.0
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,4,4.0,44,HAM,Lewis Hamilton,Mercedes,70,+39.134s,12.0,0,10,2,156.0,404.0,4.666666666666667
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,5,5.0,81,PIA,Oscar Piastri,McLaren Mercedes,70,+62.572s,10.0,0,9,0,131.0,207.0,10.333333333333334
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,6,6.0,63,RUS,George Russell,Mercedes,70,+65.825s,8.0,0,8,0,27.0,87.0,5.0
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,7,7.0,16,LEC,Charles Leclerc,Ferrari,70,+70.317s,6.0,0,8,0,84.0,215.0,5.0
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,8,8.0,55,SAI,Carlos Sainz,Ferrari,70,+71.073s,4.0,0,10,0,73.0,146.0,7.0
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,9,9.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,70,+75.709s,2.0,0,10,0,77.0,150.0,4.666666666666667
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,10,10.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,69,+1 lap,1.0,0,8,0,132.0,170.0,10.666666666666666
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,11,11.0,23,ALB,Alexander Albon,Williams Mercedes,69,+1 lap,0.0,0,8,0,39.0,171.0,8.666666666666666
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,12,12.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,69,+1 lap,0.0,0,10,0,11.0,11.0,12.333333333333334
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,13,13.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,69,+1 lap,0.0,0,0,0,5.0,9.0,
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,14,14.0,27,HUL,Nico Hulkenberg,Haas Ferrari,69,+1 lap,0.0,0,9,0,0.0,2.0,14.333333333333334
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,15,15.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,69,+1 lap,0.0,0,10,0,6.0,8.0,16.333333333333332
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,16,16.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,69,+1 lap,0.0,0,9,0,2.0,2.0,14.333333333333334
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,69,+1 lap,0.0,0,9,0,4.0,9.0,17.666666666666668
+2023,11,Flag of Hungary Hungary,23 Jul,hungary,race-result,18,18.0,2,SAR,Logan Sargeant,Williams Mercedes,67,DNF,0.0,0,9,0,2.0,8.0,14.666666666666666
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,44,1:22:30.450,25.0,1,11,0,0.0,11.0,1.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,2,2.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,44,+22.305s,18.0,0,11,10,273.0,429.0,4.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,44,+32.259s,15.0,0,9,2,174.0,447.0,6.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,4,4.0,44,HAM,Lewis Hamilton,Mercedes,44,+49.671s,13.0,0,11,0,88.0,165.0,5.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,5,5.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,44,+56.184s,10.0,0,11,0,144.0,228.0,7.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,6,6.0,63,RUS,George Russell,Mercedes,44,+63.101s,8.0,0,9,0,142.0,181.0,6.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,7,7.0,4,NOR,Lando Norris,McLaren Mercedes,44,+73.719s,6.0,0,11,0,92.0,236.0,2.6666666666666665
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,8,8.0,31,OCO,Esteban Ocon,Alpine Renault,44,+74.719s,4.0,0,8,0,66.0,93.0,10.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,9,9.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,44,+79.340s,2.0,0,9,0,33.0,49.0,11.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,10,10.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,44,+80.221s,1.0,0,11,0,41.0,183.0,16.666666666666668
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,11,11.0,10,GAS,Pierre Gasly,Alpine Renault,44,+83.084s,0.0,0,10,0,3.0,3.0,13.333333333333334
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,12,12.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,44,+85.191s,0.0,0,11,0,16.0,49.0,13.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,13,13.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,44,+95.441s,0.0,0,10,0,5.0,9.0,14.333333333333334
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,14,14.0,23,ALB,Alexander Albon,Williams Mercedes,44,+96.184s,0.0,0,9,0,4.0,9.0,10.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,15,15.0,20,MAG,Kevin Magnussen,Haas Ferrari,44,+101.754s,0.0,0,10,0,11.0,11.0,17.333333333333332
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,16,16.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,44,+103.071s,0.0,0,1,0,2.0,8.0,13.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,17,17.0,2,SAR,Logan Sargeant,Williams Mercedes,44,+104.476s,0.0,0,10,0,0.0,3.0,14.0
+2023,12,Flag of Belgium Belgium,30 Jul,belgium,race-result,18,18.0,27,HUL,Nico Hulkenberg,Haas Ferrari,44,+110.450s,0.0,0,10,0,0.0,11.0,14.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,72,2:24:04.411,25.0,1,12,0,6.0,8.0,1.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,2,2.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,72,+3.744s,19.0,0,12,11,298.0,472.0,7.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,3,3.0,10,GAS,Pierre Gasly,Alpine Renault,72,+7.058s,15.0,0,11,0,161.0,202.0,13.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,4,4.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,72,+10.068s,12.0,0,12,0,31.0,64.0,3.6666666666666665
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,5,5.0,55,SAI,Carlos Sainz,Ferrari,72,+12.541s,10.0,0,11,2,186.0,484.0,8.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,6,6.0,44,HAM,Lewis Hamilton,Mercedes,72,+13.209s,8.0,0,12,0,87.0,175.0,3.6666666666666665
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,7,7.0,4,NOR,Lando Norris,McLaren Mercedes,72,+13.232s,6.0,0,12,0,152.0,244.0,3.6666666666666665
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,8,8.0,23,ALB,Alexander Albon,Williams Mercedes,72,+15.155s,4.0,0,10,0,72.0,99.0,11.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,9,9.0,81,PIA,Oscar Piastri,McLaren Mercedes,72,+16.580s,2.0,0,10,0,15.0,15.0,8.333333333333334
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,10,10.0,31,OCO,Esteban Ocon,Alpine Renault,72,+18.346s,1.0,0,9,0,29.0,101.0,10.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,11,11.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,72,+20.087s,0.0,0,10,0,34.0,65.0,11.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,12,12.0,27,HUL,Nico Hulkenberg,Haas Ferrari,72,+20.840s,0.0,0,11,0,41.0,202.0,15.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,13,13.0,40,LAW,Liam Lawson,AlphaTauri Honda RBPT,72,+26.147s,0.0,0,0,0,6.0,8.0,
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,14,14.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,72,+27.388s,0.0,0,12,0,0.0,3.0,12.0
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,15,15.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,72,+29.893s,0.0,0,12,0,5.0,9.0,13.666666666666666
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,16,16.0,20,MAG,Kevin Magnussen,Haas Ferrari,72,+31.410s,0.0,0,11,0,3.0,3.0,16.666666666666668
+2023,13,Flag of Netherlands Netherlands,27 Aug,netherlands,race-result,17,17.0,63,RUS,George Russell,Mercedes,72,+55.754s,0.0,0,10,0,2.0,8.0,5.666666666666667
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,51,1:13:41.143,25.0,1,13,0,92.0,244.0,1.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,2,2.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,51,+6.064s,18.0,0,13,12,323.0,509.0,3.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,3,3.0,55,SAI,Carlos Sainz,Ferrari,51,+11.193s,15.0,0,12,2,204.0,527.0,7.666666666666667
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,51,+11.377s,12.0,0,10,0,102.0,190.0,6.333333333333333
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,5,5.0,63,RUS,George Russell,Mercedes,51,+23.028s,10.0,0,11,0,100.0,202.0,9.666666666666666
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,6,6.0,44,HAM,Lewis Hamilton,Mercedes,51,+42.679s,8.0,0,13,0,102.0,254.0,4.666666666666667
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,7,7.0,23,ALB,Alexander Albon,Williams Mercedes,51,+45.106s,6.0,0,11,0,160.0,262.0,11.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,8,8.0,4,NOR,Lando Norris,McLaren Mercedes,51,+45.449s,4.0,0,13,0,21.0,21.0,5.333333333333333
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,9,9.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,51,+46.294s,2.0,0,13,0,76.0,105.0,5.333333333333333
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,10,10.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,51,+64.056s,1.0,0,13,0,163.0,204.0,12.666666666666666
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,11,11.0,40,LAW,Liam Lawson,AlphaTauri Honda RBPT,51,+70.638s,0.0,0,1,0,6.0,10.0,13.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,12,12.0,81,PIA,Oscar Piastri,McLaren Mercedes,51,+73.074s,0.0,0,11,0,0.0,3.0,6.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,13,13.0,2,SAR,Logan Sargeant,Williams Mercedes,51,+78.557s,0.0,0,11,0,29.0,105.0,15.333333333333334
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,14,14.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,51,+80.164s,0.0,0,11,0,0.0,21.0,14.666666666666666
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,15,15.0,10,GAS,Pierre Gasly,Alpine Renault,51,+82.510s,0.0,0,12,0,4.0,10.0,10.666666666666666
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,16,16.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,51,+87.266s,0.0,0,11,0,31.0,65.0,10.0
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,17,17.0,27,HUL,Nico Hulkenberg,Haas Ferrari,50,+1 lap,0.0,0,12,0,41.0,204.0,14.666666666666666
+2023,14,Flag of Italy Italy,03 Sep,italy,race-result,18,18.0,20,MAG,Kevin Magnussen,Haas Ferrari,50,+1 lap,0.0,0,12,0,6.0,8.0,16.0
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,1,1.0,55,SAI,Carlos Sainz,Ferrari,62,1:46:37.418,25.0,1,13,0,2.0,8.0,5.333333333333333
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,62,+0.812s,18.0,0,14,1,127.0,227.0,7.333333333333333
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,62,+1.269s,16.0,0,14,0,94.0,123.0,5.333333333333333
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,62,+21.177s,12.0,0,11,0,176.0,278.0,4.666666666666667
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,5,5.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,62,+21.441s,10.0,0,14,0,112.0,239.0,1.0
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,6,6.0,10,GAS,Pierre Gasly,Alpine Renault,62,+38.441s,8.0,0,13,12,333.0,537.0,9.666666666666666
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,7,7.0,81,PIA,Oscar Piastri,McLaren Mercedes,62,+41.479s,6.0,0,12,0,39.0,73.0,8.666666666666666
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,8,8.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,62,+59.534s,4.0,0,14,0,35.0,129.0,2.6666666666666665
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,9,9.0,40,LAW,Liam Lawson,AlphaTauri Honda RBPT,62,+65.918s,2.0,0,2,2,208.0,541.0,12.0
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,10,10.0,20,MAG,Kevin Magnussen,Haas Ferrari,62,+72.116s,1.0,0,13,0,2.0,5.0,16.333333333333332
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,11,11.0,23,ALB,Alexander Albon,Williams Mercedes,62,+73.417s,0.0,0,12,0,3.0,9.0,9.666666666666666
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,12,12.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,62,+83.649s,0.0,0,12,0,21.0,21.0,14.333333333333334
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,13,13.0,27,HUL,Nico Hulkenberg,Haas Ferrari,62,+86.201s,0.0,0,13,0,4.0,10.0,15.666666666666666
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,14,14.0,2,SAR,Logan Sargeant,Williams Mercedes,62,+86.889s,0.0,0,12,0,6.0,9.0,16.0
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,15,15.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,62,+87.603s,0.0,0,14,0,0.0,21.0,5.333333333333333
+2023,15,Flag of Singapore Singapore,17 Sep,singapore,race-result,16,16.0,63,RUS,George Russell,Mercedes,61,DNF,0.0,0,12,0,163.0,204.0,9.333333333333334
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,53,1:30:58.421,26.0,1,15,0,102.0,278.0,2.3333333333333335
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,53,+19.387s,18.0,0,15,13,359.0,567.0,5.666666666666667
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,3,3.0,81,PIA,Oscar Piastri,McLaren Mercedes,53,+36.494s,15.0,0,13,0,112.0,147.0,9.333333333333334
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,53,+43.998s,12.0,0,12,0,50.0,162.0,3.6666666666666665
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,5,5.0,44,HAM,Lewis Hamilton,Mercedes,53,+49.376s,10.0,0,15,0,124.0,251.0,5.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,6,6.0,55,SAI,Carlos Sainz,Ferrari,53,+50.221s,8.0,0,14,0,186.0,288.0,3.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,7,7.0,63,RUS,George Russell,Mercedes,53,+57.659s,6.0,0,13,1,135.0,259.0,12.666666666666666
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,8,8.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,53,+74.725s,4.0,0,15,0,108.0,294.0,8.666666666666666
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,9,9.0,31,OCO,Esteban Ocon,Alpine Renault,53,+79.678s,2.0,0,10,0,167.0,208.0,10.666666666666666
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,10,10.0,10,GAS,Pierre Gasly,Alpine Renault,53,+83.155s,1.0,0,14,0,36.0,75.0,8.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,11,11.0,40,LAW,Liam Lawson,AlphaTauri Honda RBPT,52,+1 lap,0.0,0,3,0,40.0,76.0,11.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,12,12.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,52,+1 lap,0.0,0,13,0,2.0,5.0,13.333333333333334
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,13,13.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,52,+1 lap,0.0,0,13,0,3.0,5.0,13.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,14,14.0,27,HUL,Nico Hulkenberg,Haas Ferrari,52,+1 lap,0.0,0,14,0,4.0,10.0,14.0
+2023,16,Flag of Japan Japan,24 Sep,japan,race-result,15,15.0,20,MAG,Kevin Magnussen,Haas Ferrari,52,+1 lap,0.0,0,14,0,6.0,9.0,14.666666666666666
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,57,1:27:39.168,26.0,1,16,0,3.0,9.0,2.3333333333333335
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,2,2.0,81,PIA,Oscar Piastri,McLaren Mercedes,57,+4.833s,18.0,0,14,14,385.0,593.0,7.333333333333333
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,3,3.0,4,NOR,Lando Norris,McLaren Mercedes,57,+5.969s,15.0,0,16,0,68.0,180.0,4.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,4,4.0,63,RUS,George Russell,Mercedes,57,+34.119s,12.0,0,14,0,127.0,195.0,9.333333333333334
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,5,5.0,16,LEC,Charles Leclerc,Ferrari,57,+38.976s,10.0,0,13,0,120.0,306.0,4.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,6,6.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,57,+49.032s,8.0,0,16,0,134.0,269.0,10.666666666666666
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,7,7.0,31,OCO,Esteban Ocon,Alpine Renault,57,+62.390s,6.0,0,11,0,175.0,216.0,9.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,8,8.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,57,+66.563s,4.0,0,14,0,42.0,82.0,12.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,9,9.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,57,+76.127s,2.0,0,14,0,10.0,14.0,13.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,10,10.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,57,+80.181s,1.0,0,15,0,6.0,16.0,4.666666666666667
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,11,11.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,57,+81.652s,0.0,0,12,2,209.0,594.0,12.0
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,12,12.0,10,GAS,Pierre Gasly,Alpine Renault,57,+82.300s,0.0,0,15,0,41.0,216.0,10.333333333333334
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,13,13.0,23,ALB,Alexander Albon,Williams Mercedes,57,+91.014s,0.0,0,13,0,40.0,82.0,8.666666666666666
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,14,14.0,20,MAG,Kevin Magnussen,Haas Ferrari,56,+1 lap,0.0,0,15,0,21.0,21.0,14.333333333333334
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,15,15.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,56,+1 lap,0.0,0,14,0,3.0,9.0,12.333333333333334
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,16,16.0,27,HUL,Nico Hulkenberg,Haas Ferrari,56,+1 lap,0.0,0,15,0,3.0,5.0,14.666666666666666
+2023,17,Flag of Qatar Qatar,08 Oct,qatar,race-result,17,17.0,40,LAW,Liam Lawson,AlphaTauri Honda RBPT,56,+1 lap,0.0,0,4,0,6.0,9.0,10.333333333333334
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,56,1:35:21.362,25.0,1,17,0,2.0,5.0,2.3333333333333335
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,56,+10.730s,18.0,0,17,15,410.0,619.0,2.3333333333333335
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,3,3.0,55,SAI,Carlos Sainz,Ferrari,56,+15.134s,15.0,0,15,0,145.0,213.0,3.3333333333333335
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,4,4.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,56,+18.460s,12.0,0,16,1,150.0,284.0,6.666666666666667
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,5,5.0,63,RUS,George Russell,Mercedes,56,+24.999s,10.0,0,15,2,221.0,631.0,9.0
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,6,6.0,10,GAS,Pierre Gasly,Alpine Renault,56,+47.996s,8.0,0,16,0,130.0,316.0,9.333333333333334
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,7,7.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,56,+48.696s,6.0,0,13,0,48.0,90.0,12.666666666666666
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,8,8.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,56,+74.385s,5.0,0,15,0,47.0,222.0,14.0
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,9,9.0,23,ALB,Alexander Albon,Williams Mercedes,56,+86.714s,2.0,0,14,0,8.0,10.0,10.333333333333334
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,10,10.0,2,SAR,Logan Sargeant,Williams Mercedes,56,+87.998s,1.0,0,13,0,23.0,23.0,14.666666666666666
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,11,11.0,27,HUL,Nico Hulkenberg,Haas Ferrari,56,+89.904s,0.0,0,16,0,1.0,24.0,14.333333333333334
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,12,12.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,56,+98.601s,0.0,0,15,0,6.0,9.0,10.666666666666666
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,13,13.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,55,+1 lap,0.0,0,15,0,10.0,16.0,11.333333333333334
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,14,14.0,20,MAG,Kevin Magnussen,Haas Ferrari,55,+1 lap,0.0,0,16,0,6.0,16.0,13.0
+2023,18,Flag of United States of America United States,22 Oct,united-states,race-result,15,15.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,55,+1 lap,0.0,0,2,0,3.0,9.0,14.5
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,71,2:02:30.814,25.0,1,18,0,0.0,10.0,1.0
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,71,+13.875s,19.0,0,16,16,435.0,656.0,4.666666666666667
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,71,+23.124s,15.0,0,14,0,205.0,335.0,4.333333333333333
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,4,4.0,55,SAI,Carlos Sainz,Ferrari,71,+27.154s,12.0,0,16,0,149.0,299.0,3.3333333333333335
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,5,5.0,4,NOR,Lando Norris,McLaren Mercedes,71,+33.266s,10.0,0,18,1,162.0,311.0,2.3333333333333335
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,6,6.0,63,RUS,George Russell,Mercedes,71,+41.020s,8.0,0,16,0,155.0,223.0,5.333333333333333
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,7,7.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,71,+41.570s,6.0,0,3,0,138.0,343.0,14.666666666666666
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,8,8.0,81,PIA,Oscar Piastri,McLaren Mercedes,71,+43.104s,4.0,0,15,0,6.0,16.0,4.0
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,9,9.0,23,ALB,Alexander Albon,Williams Mercedes,71,+48.573s,2.0,0,15,0,72.0,227.0,11.0
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,10,10.0,31,OCO,Esteban Ocon,Alpine Renault,71,+62.879s,1.0,0,12,0,25.0,26.0,8.666666666666666
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,11,11.0,10,GAS,Pierre Gasly,Alpine Renault,71,+66.208s,0.0,0,17,0,43.0,91.0,9.333333333333334
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,12,12.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,71,+78.982s,0.0,0,16,0,48.0,91.0,11.666666666666666
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,13,13.0,27,HUL,Nico Hulkenberg,Haas Ferrari,71,+80.309s,0.0,0,17,0,8.0,16.0,13.666666666666666
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,14,14.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,71,+81.676s,0.0,0,16,0,6.0,9.0,11.666666666666666
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,15,15.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,71,+85.597s,0.0,0,16,0,6.0,16.0,10.0
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,70,DNF,0.0,0,14,0,10.0,16.0,12.333333333333334
+2023,19,Flag of Mexico Mexico,29 Oct,mexico,race-result,17,17.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,66,DNF,0.0,0,14,0,1.0,26.0,11.333333333333334
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,71,1:56:48.894,25.0,1,19,0,47.0,222.0,1.0
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,2,2.0,4,NOR,Lando Norris,McLaren Mercedes,71,+8.277s,19.0,0,19,17,460.0,681.0,3.3333333333333335
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,3,3.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,71,+34.155s,15.0,0,17,0,174.0,246.0,9.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,4,4.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,71,+34.208s,12.0,0,17,0,190.0,237.0,7.333333333333333
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,5,5.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,71,+40.845s,10.0,0,15,2,233.0,693.0,11.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,6,6.0,55,SAI,Carlos Sainz,Ferrari,71,+50.188s,8.0,0,17,0,57.0,247.0,4.333333333333333
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,7,7.0,10,GAS,Pierre Gasly,Alpine Renault,71,+56.093s,6.0,0,18,1,170.0,319.0,9.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,8,8.0,44,HAM,Lewis Hamilton,Mercedes,71,+62.859s,4.0,0,17,0,54.0,97.0,3.3333333333333335
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,9,9.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,71,+69.880s,2.0,0,17,0,209.0,347.0,11.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,10,10.0,31,OCO,Esteban Ocon,Alpine Renault,70,+1 lap,1.0,0,13,0,10.0,18.0,8.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,11,11.0,2,SAR,Logan Sargeant,Williams Mercedes,70,+1 lap,0.0,0,15,0,44.0,98.0,13.333333333333334
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,12,12.0,27,HUL,Nico Hulkenberg,Haas Ferrari,70,+1 lap,0.0,0,18,0,1.0,26.0,13.333333333333334
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,13,13.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,70,+1 lap,0.0,0,4,0,6.0,9.0,12.666666666666666
+2023,20,Flag of Brazil Brazil,05 Nov,brazil,race-result,14,14.0,81,PIA,Oscar Piastri,McLaren Mercedes,69,+2 laps,0.0,0,16,0,6.0,18.0,4.333333333333333
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,50,1:29:08.289,25.0,1,20,0,72.0,246.0,1.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,2,2.0,16,LEC,Charles Leclerc,Ferrari,50,+2.070s,18.0,0,15,18,485.0,718.0,4.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,3,3.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,50,+2.241s,15.0,0,18,0,167.0,337.0,6.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,4,4.0,31,OCO,Esteban Ocon,Alpine Renault,50,+18.665s,12.0,0,14,2,248.0,733.0,9.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,5,5.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,50,+20.067s,10.0,0,16,0,56.0,110.0,9.666666666666666
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,6,6.0,55,SAI,Carlos Sainz,Ferrari,50,+20.834s,8.0,0,18,0,67.0,257.0,4.333333333333333
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,7,7.0,44,HAM,Lewis Hamilton,Mercedes,50,+21.755s,6.0,0,18,1,178.0,345.0,5.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,8,8.0,63,RUS,George Russell,Mercedes,50,+23.091s,4.0,0,17,0,215.0,353.0,5.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,9,9.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,50,+25.964s,2.0,0,18,0,142.0,357.0,5.666666666666667
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,10,10.0,81,PIA,Oscar Piastri,McLaren Mercedes,50,+29.496s,2.0,0,17,0,192.0,259.0,8.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,11,11.0,10,GAS,Pierre Gasly,Alpine Renault,50,+34.270s,0.0,0,19,0,74.0,248.0,8.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,12,12.0,23,ALB,Alexander Albon,Williams Mercedes,50,+43.398s,0.0,0,16,0,54.0,110.0,10.333333333333334
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,50,+44.825s,0.0,0,17,0,25.0,26.0,14.333333333333334
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,14,14.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,50,+48.525s,0.0,0,5,0,3.0,9.0,11.666666666666666
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,15,15.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,50,+50.162s,0.0,0,17,0,6.0,18.0,12.0
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,50,+50.882s,0.0,0,16,0,6.0,16.0,12.333333333333334
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,17,17.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,50,+85.350s,0.0,0,17,0,1.0,26.0,11.666666666666666
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,18,18.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,46,DNF,0.0,0,18,0,10.0,16.0,9.666666666666666
+2023,21,Flag of United States of America Las Vegas,18 Nov,las-vegas,race-result,19,19.0,27,HUL,Nico Hulkenberg,Haas Ferrari,45,DNF,0.0,0,19,0,10.0,18.0,12.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,1,1.0,1,VER,Max Verstappen,Red Bull Racing Honda RBPT,58,1:27:02.624,26.0,1,21,0,6.0,9.0,1.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,2,2.0,16,LEC,Charles Leclerc,Ferrari,58,+17.993s,18.0,0,16,19,511.0,759.0,3.3333333333333335
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,3,3.0,63,RUS,George Russell,Mercedes,58,+20.328s,15.0,0,18,0,185.0,363.0,6.333333333333333
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,4,4.0,11,PER,Sergio Perez,Red Bull Racing Honda RBPT,58,+21.453s,12.0,0,19,0,157.0,372.0,3.6666666666666665
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,5,5.0,4,NOR,Lando Norris,McLaren Mercedes,58,+24.284s,10.0,0,20,2,260.0,771.0,3.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,6,6.0,81,PIA,Oscar Piastri,McLaren Mercedes,58,+31.487s,8.0,0,18,0,184.0,258.0,10.666666666666666
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,7,7.0,14,ALO,Fernando Alonso,Aston Martin Aramco Mercedes,58,+39.512s,6.0,0,19,0,82.0,266.0,6.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,8,8.0,22,TSU,Yuki Tsunoda,AlphaTauri Honda RBPT,58,+43.088s,4.0,0,19,0,198.0,265.0,13.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,9,9.0,44,HAM,Lewis Hamilton,Mercedes,58,+44.424s,2.0,0,19,0,14.0,22.0,5.666666666666667
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,10,10.0,18,STR,Lance Stroll,Aston Martin Aramco Mercedes,58,+55.632s,1.0,0,17,0,217.0,374.0,9.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,11,11.0,3,RIC,Daniel Ricciardo,AlphaTauri Honda RBPT,58,+56.229s,0.0,0,6,0,68.0,266.0,11.333333333333334
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,12,12.0,31,OCO,Esteban Ocon,Alpine Renault,58,+66.373s,0.0,0,15,0,6.0,22.0,8.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,13,13.0,10,GAS,Pierre Gasly,Alpine Renault,58,+70.360s,0.0,0,20,0,56.0,110.0,9.666666666666666
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,14,14.0,23,ALB,Alexander Albon,Williams Mercedes,58,+73.184s,0.0,0,17,0,54.0,110.0,10.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,15,15.0,27,HUL,Nico Hulkenberg,Haas Ferrari,58,+83.696s,0.0,0,20,0,25.0,26.0,14.666666666666666
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,16,16.0,2,SAR,Logan Sargeant,Williams Mercedes,58,+87.791s,0.0,0,17,0,6.0,9.0,14.333333333333334
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,17,17.0,24,ZHO,Zhou Guanyu,Alfa Romeo Ferrari,58,+89.422s,0.0,0,18,0,1.0,26.0,14.0
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,18,18.0,55,SAI,Carlos Sainz,Ferrari,57,DNF,0.0,0,19,0,6.0,16.0,5.333333333333333
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,19,19.0,77,BOT,Valtteri Bottas,Alfa Romeo Ferrari,57,+1 lap,0.0,0,18,1,178.0,363.0,14.666666666666666
+2023,22,Flag of United Arab Emirates Abu Dhabi,26 Nov,abu-dhabi,race-result,20,20.0,20,MAG,Kevin Magnussen,Haas Ferrari,57,+1 lap,0.0,0,18,0,10.0,16.0,13.666666666666666

@@ -1,0 +1,23 @@
+season,position,driver_code,driver_name,nationality,team,points
+2023,1,VER,Max Verstappen,NED,Red Bull Racing Honda RBPT,575.0
+2023,2,PER,Sergio Perez,MEX,Red Bull Racing Honda RBPT,285.0
+2023,3,HAM,Lewis Hamilton,GBR,Mercedes,234.0
+2023,4,ALO,Fernando Alonso,ESP,Aston Martin Aramco Mercedes,206.0
+2023,5,LEC,Charles Leclerc,MON,Ferrari,206.0
+2023,6,NOR,Lando Norris,GBR,McLaren Mercedes,205.0
+2023,7,SAI,Carlos Sainz,ESP,Ferrari,200.0
+2023,8,RUS,George Russell,GBR,Mercedes,175.0
+2023,9,PIA,Oscar Piastri,AUS,McLaren Mercedes,97.0
+2023,10,STR,Lance Stroll,CAN,Aston Martin Aramco Mercedes,74.0
+2023,11,GAS,Pierre Gasly,FRA,Alpine Renault,62.0
+2023,12,OCO,Esteban Ocon,FRA,Alpine Renault,58.0
+2023,13,ALB,Alexander Albon,THA,Williams Mercedes,27.0
+2023,14,TSU,Yuki Tsunoda,JPN,AlphaTauri Honda RBPT,17.0
+2023,15,BOT,Valtteri Bottas,FIN,Alfa Romeo Ferrari,10.0
+2023,16,HUL,Nico Hulkenberg,GER,Haas Ferrari,9.0
+2023,17,RIC,Daniel Ricciardo,AUS,AlphaTauri Honda RBPT,6.0
+2023,18,ZHO,Zhou Guanyu,CHN,Alfa Romeo Ferrari,6.0
+2023,19,MAG,Kevin Magnussen,DEN,Haas Ferrari,3.0
+2023,20,LAW,Liam Lawson,NZL,AlphaTauri Honda RBPT,2.0
+2023,21,SAR,Logan Sargeant,USA,Williams Mercedes,1.0
+2023,22,DEV,Nyck De Vries,NED,AlphaTauri Honda RBPT,0.0

@@ -1,0 +1,25 @@
+season,position,driver_code,driver_name,nationality,team,points
+2016,1,ROS,Nico Rosberg,GER,Mercedes,385.0
+2016,2,HAM,Lewis Hamilton,GBR,Mercedes,380.0
+2016,3,RIC,Daniel Ricciardo,AUS,Red Bull Racing TAG Heuer,256.0
+2016,4,VET,Sebastian Vettel,GER,Ferrari,212.0
+2016,5,VER,Max Verstappen,NED,Red Bull Racing TAG Heuer,204.0
+2016,6,RAI,Kimi Räikkönen,FIN,Ferrari,186.0
+2016,7,PER,Sergio Perez,MEX,Force India Mercedes,101.0
+2016,8,BOT,Valtteri Bottas,FIN,Williams Mercedes,85.0
+2016,9,HUL,Nico Hulkenberg,GER,Force India Mercedes,72.0
+2016,10,ALO,Fernando Alonso,ESP,McLaren Honda,54.0
+2016,11,MAS,Felipe Massa,BRA,Williams Mercedes,53.0
+2016,12,SAI,Carlos Sainz,ESP,Toro Rosso Ferrari,46.0
+2016,13,GRO,Romain Grosjean,FRA,Haas Ferrari,29.0
+2016,14,KVY,Daniil Kvyat,RUS,Toro Rosso Ferrari,25.0
+2016,15,BUT,Jenson Button,GBR,McLaren Honda,21.0
+2016,16,MAG,Kevin Magnussen,DEN,Renault,7.0
+2016,17,NAS,Felipe Nasr,BRA,Sauber Ferrari,2.0
+2016,18,PAL,Jolyon Palmer,GBR,Renault,1.0
+2016,19,WEH,Pascal Wehrlein,GER,MRT Mercedes,1.0
+2016,20,VAN,Stoffel Vandoorne,BEL,McLaren Honda,1.0
+2016,21,GUT,Esteban Gutierrez,MEX,Haas Ferrari,0.0
+2016,22,ERI,Marcus Ericsson,SWE,Sauber Ferrari,0.0
+2016,23,OCO,Esteban Ocon,FRA,MRT Mercedes,0.0
+2016,24,HAR,Rio Haryanto,INA,MRT Mercedes,0.0

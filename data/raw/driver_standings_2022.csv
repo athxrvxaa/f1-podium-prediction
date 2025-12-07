@@ -1,0 +1,23 @@
+season,position,driver_code,driver_name,nationality,team,points
+2022,1,VER,Max Verstappen,NED,Red Bull Racing RBPT,454.0
+2022,2,LEC,Charles Leclerc,MON,Ferrari,308.0
+2022,3,PER,Sergio Perez,MEX,Red Bull Racing RBPT,305.0
+2022,4,RUS,George Russell,GBR,Mercedes,275.0
+2022,5,SAI,Carlos Sainz,ESP,Ferrari,246.0
+2022,6,HAM,Lewis Hamilton,GBR,Mercedes,240.0
+2022,7,NOR,Lando Norris,GBR,McLaren Mercedes,122.0
+2022,8,OCO,Esteban Ocon,FRA,Alpine Renault,92.0
+2022,9,ALO,Fernando Alonso,ESP,Alpine Renault,81.0
+2022,10,BOT,Valtteri Bottas,FIN,Alfa Romeo Ferrari,49.0
+2022,11,RIC,Daniel Ricciardo,AUS,McLaren Mercedes,37.0
+2022,12,VET,Sebastian Vettel,GER,Aston Martin Aramco Mercedes,37.0
+2022,13,MAG,Kevin Magnussen,DEN,Haas Ferrari,25.0
+2022,14,GAS,Pierre Gasly,FRA,AlphaTauri RBPT,23.0
+2022,15,STR,Lance Stroll,CAN,Aston Martin Aramco Mercedes,18.0
+2022,16,MSC,Mick Schumacher,GER,Haas Ferrari,12.0
+2022,17,TSU,Yuki Tsunoda,JPN,AlphaTauri RBPT,12.0
+2022,18,ZHO,Zhou Guanyu,CHN,Alfa Romeo Ferrari,6.0
+2022,19,ALB,Alexander Albon,THA,Williams Mercedes,4.0
+2022,20,LAT,Nicholas Latifi,CAN,Williams Mercedes,2.0
+2022,21,DEV,Nyck De Vries,NED,Williams Mercedes,2.0
+2022,22,HUL,Nico Hulkenberg,GER,Aston Martin Aramco Mercedes,0.0

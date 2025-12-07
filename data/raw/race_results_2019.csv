@@ -1,0 +1,421 @@
+season,round,race_name,race_date,race_id,race_slug,position_text,position,car_number,driver_code,driver_name,team,laps,time_retired,points
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,1,1.0,77,BOT,Valtteri Bottas,Mercedes,58,1:25:27.325,26.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,58,+20.886s,18.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing Honda,58,+22.520s,15.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,58,+57.109s,12.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,5,5.0,16,LEC,Charles Leclerc,Ferrari,58,+58.230s,10.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,6,6.0,20,MAG,Kevin Magnussen,Haas Ferrari,58,+87.156s,8.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,7,7.0,27,HUL,Nico Hulkenberg,Renault,57,+1 lap,6.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,8,8.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,57,+1 lap,4.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,9,9.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,57,+1 lap,2.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,10,10.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,57,+1 lap,1.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,11,11.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,57,+1 lap,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,12,12.0,4,NOR,Lando Norris,McLaren Renault,57,+1 lap,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,13,13.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,57,+1 lap,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,14,14.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,57,+1 lap,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,15,15.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,57,+1 lap,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,56,+2 laps,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,17,17.0,88,KUB,Robert Kubica,Williams Mercedes,55,+3 laps,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,29,DNF,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,NC,,3,RIC,Daniel Ricciardo,Renault,28,DNF,0.0
+2019,1,Flag of Australia Australia,17 Mar,australia,race-result,NC,,55,SAI,Carlos Sainz,McLaren Renault,9,DNF,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,57,1:34:21.295,25.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,57,+2.980s,18.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,57,+6.131s,16.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,57,+6.408s,12.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,57,+36.068s,10.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,6,6.0,4,NOR,Lando Norris,McLaren Renault,57,+45.754s,8.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,7,7.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,57,+47.470s,6.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,8,8.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,57,+58.094s,4.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,9,9.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,57,+62.697s,2.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,10,10.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,57,+63.696s,1.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,11,11.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,57,+64.599s,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,12,12.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,56,+1 lap,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,56,+1 lap,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,14,14.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,56,+1 lap,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,15,15.0,63,RUS,George Russell,Williams Mercedes,56,+1 lap,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,16,16.0,88,KUB,Robert Kubica,Williams Mercedes,55,+2 laps,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,17,17.0,27,HUL,Nico Hulkenberg,Renault,53,DNF,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,18,18.0,3,RIC,Daniel Ricciardo,Renault,53,DNF,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,19,19.0,55,SAI,Carlos Sainz,McLaren Renault,53,DNF,0.0
+2019,2,Flag of Bahrain Bahrain,31 Mar,bahrain,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,16,DNF,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,56,1:32:06.350,25.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,56,+6.552s,18.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,56,+13.744s,15.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,56,+27.627s,12.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,5,5.0,16,LEC,Charles Leclerc,Ferrari,56,+31.276s,10.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,6,6.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,56,+89.307s,9.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,7,7.0,3,RIC,Daniel Ricciardo,Renault,55,+1 lap,6.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,8,8.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,55,+1 lap,4.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,9,9.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,55,+1 lap,2.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,10,10.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,55,+1 lap,1.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,11,11.0,8,GRO,Romain Grosjean,Haas Ferrari,55,+1 lap,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,12,12.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,55,+1 lap,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,55,+1 lap,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,14,14.0,55,SAI,Carlos Sainz,McLaren Renault,55,+1 lap,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,15,15.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,55,+1 lap,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,54,+2 laps,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,17,17.0,88,KUB,Robert Kubica,Williams Mercedes,54,+2 laps,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,18,18.0,4,NOR,Lando Norris,McLaren Renault,50,DNF,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,NC,,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,41,DNF,0.0
+2019,3,Flag of People’s Republic of China China,14 Apr,china,race-result,NC,,27,HUL,Nico Hulkenberg,Renault,16,DNF,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,1,1.0,77,BOT,Valtteri Bottas,Mercedes,51,1:31:52.942,25.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,51,+1.524s,18.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,51,+11.739s,15.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,51,+17.493s,12.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,5,5.0,16,LEC,Charles Leclerc,Ferrari,51,+69.107s,11.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,6,6.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,51,+76.416s,8.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,7,7.0,55,SAI,Carlos Sainz,McLaren Renault,51,+83.826s,6.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,8,8.0,4,NOR,Lando Norris,McLaren Renault,51,+100.268s,4.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,9,9.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,51,+103.816s,2.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,10,10.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,50,+1 lap,1.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,11,11.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,50,+1 lap,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,12,12.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,50,+1 lap,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,50,+1 lap,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,14,14.0,27,HUL,Nico Hulkenberg,Renault,50,+1 lap,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,15,15.0,63,RUS,George Russell,Williams Mercedes,49,+2 laps,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,16,16.0,88,KUB,Robert Kubica,Williams Mercedes,49,+2 laps,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,NC,,10,GAS,Pierre Gasly,Red Bull Racing Honda,38,DNF,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,38,DNF,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,NC,,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,33,DNF,0.0
+2019,4,Flag of Azerbaijan Azerbaijan,28 Apr,azerbaijan,race-result,NC,,3,RIC,Daniel Ricciardo,Renault,31,DNF,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,66,1:35:50.443,26.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,66,+4.074s,18.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing Honda,66,+7.679s,15.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,66,+9.167s,12.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,5,5.0,16,LEC,Charles Leclerc,Ferrari,66,+13.361s,10.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,6,6.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,66,+19.576s,8.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,7,7.0,20,MAG,Kevin Magnussen,Haas Ferrari,66,+28.159s,6.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,8,8.0,55,SAI,Carlos Sainz,McLaren Renault,66,+32.342s,4.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,9,9.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,66,+33.056s,2.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,10,10.0,8,GRO,Romain Grosjean,Haas Ferrari,66,+34.641s,1.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,11,11.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,66,+35.445s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,12,12.0,3,RIC,Daniel Ricciardo,Renault,66,+36.758s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,13,13.0,27,HUL,Nico Hulkenberg,Renault,66,+39.241s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,14,14.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,66,+41.803s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,15,15.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,66,+46.877s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,16,16.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,66,+47.691s,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,17,17.0,63,RUS,George Russell,Williams Mercedes,65,+1 lap,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,18,18.0,88,KUB,Robert Kubica,Williams Mercedes,65,+1 lap,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,NC,,18,STR,Lance Stroll,Racing Point BWT Mercedes,44,DNF,0.0
+2019,5,Flag of Spain Spain,12 May,spain,race-result,NC,,4,NOR,Lando Norris,McLaren Renault,44,DNF,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,78,1:43:28.437,25.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,78,+2.602s,18.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,3,3.0,77,BOT,Valtteri Bottas,Mercedes,78,+3.162s,15.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,78,+5.537s,12.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,5,5.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,78,+9.946s,11.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,6,6.0,55,SAI,Carlos Sainz,McLaren Renault,78,+53.454s,8.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,7,7.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,78,+54.574s,6.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,8,8.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,78,+55.200s,4.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,9,9.0,3,RIC,Daniel Ricciardo,Renault,78,+60.894s,2.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,10,10.0,8,GRO,Romain Grosjean,Haas Ferrari,78,+61.034s,1.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,11,11.0,4,NOR,Lando Norris,McLaren Renault,78,+66.801s,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,12,12.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,13,13.0,27,HUL,Nico Hulkenberg,Renault,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,14,14.0,20,MAG,Kevin Magnussen,Haas Ferrari,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,15,15.0,63,RUS,George Russell,Williams Mercedes,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,16,16.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,17,17.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,18,18.0,88,KUB,Robert Kubica,Williams Mercedes,77,+1 lap,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,19,19.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,76,+2 laps,0.0
+2019,6,Flag of Monaco Monaco,26 May,monaco,race-result,NC,,16,LEC,Charles Leclerc,Ferrari,16,DNF,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,70,1:29:07.084,25.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,70,+3.658s,18.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,70,+4.696s,15.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,4,4.0,77,BOT,Valtteri Bottas,Mercedes,70,+51.043s,13.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,5,5.0,33,VER,Max Verstappen,Red Bull Racing Honda,70,+57.655s,10.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,6,6.0,3,RIC,Daniel Ricciardo,Renault,69,+1 lap,8.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,7,7.0,27,HUL,Nico Hulkenberg,Renault,69,+1 lap,6.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,8,8.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,69,+1 lap,4.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,9,9.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,69,+1 lap,2.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,10,10.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,69,+1 lap,1.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,11,11.0,55,SAI,Carlos Sainz,McLaren Renault,69,+1 lap,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,12,12.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,69,+1 lap,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,13,13.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,69,+1 lap,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,14,14.0,8,GRO,Romain Grosjean,Haas Ferrari,69,+1 lap,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,15,15.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,69,+1 lap,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,68,+2 laps,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,68,+2 laps,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,18,18.0,88,KUB,Robert Kubica,Williams Mercedes,67,+3 laps,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,NC,,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,59,DNF,0.0
+2019,7,Flag of Canada Canada,09 Jun,canada,race-result,NC,,4,NOR,Lando Norris,McLaren Renault,8,DNF,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,53,1:24:31.198,25.0
+2019,8,Flag of France France,23 Jun,france,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,53,+18.056s,18.0
+2019,8,Flag of France France,23 Jun,france,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,53,+18.985s,15.0
+2019,8,Flag of France France,23 Jun,france,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,53,+34.905s,12.0
+2019,8,Flag of France France,23 Jun,france,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,53,+62.796s,11.0
+2019,8,Flag of France France,23 Jun,france,race-result,6,6.0,55,SAI,Carlos Sainz,McLaren Renault,53,+95.462s,8.0
+2019,8,Flag of France France,23 Jun,france,race-result,7,7.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,52,+1 lap,6.0
+2019,8,Flag of France France,23 Jun,france,race-result,8,8.0,27,HUL,Nico Hulkenberg,Renault,52,+1 lap,4.0
+2019,8,Flag of France France,23 Jun,france,race-result,9,9.0,4,NOR,Lando Norris,McLaren Renault,52,+1 lap,2.0
+2019,8,Flag of France France,23 Jun,france,race-result,10,10.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,52,+1 lap,1.0
+2019,8,Flag of France France,23 Jun,france,race-result,11,11.0,3,RIC,Daniel Ricciardo,Renault,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,12,12.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,13,13.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,14,14.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,15,15.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,16,16.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,52,+1 lap,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,18,18.0,88,KUB,Robert Kubica,Williams Mercedes,51,+2 laps,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,19,19.0,63,RUS,George Russell,Williams Mercedes,51,+2 laps,0.0
+2019,8,Flag of France France,23 Jun,france,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,44,DNF,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,1,1.0,33,VER,Max Verstappen,Red Bull Racing Honda,71,1:22:01.822,26.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,2,2.0,16,LEC,Charles Leclerc,Ferrari,71,+2.724s,18.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,3,3.0,77,BOT,Valtteri Bottas,Mercedes,71,+18.960s,15.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,71,+19.610s,12.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,5,5.0,44,HAM,Lewis Hamilton,Mercedes,71,+22.805s,10.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,6,6.0,4,NOR,Lando Norris,McLaren Renault,70,+1 lap,8.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,7,7.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,70,+1 lap,6.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,8,8.0,55,SAI,Carlos Sainz,McLaren Renault,70,+1 lap,4.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,9,9.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,70,+1 lap,2.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,10,10.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,70,+1 lap,1.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,11,11.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,12,12.0,3,RIC,Daniel Ricciardo,Renault,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,13,13.0,27,HUL,Nico Hulkenberg,Renault,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,14,14.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,15,15.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,16,16.0,8,GRO,Romain Grosjean,Haas Ferrari,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,17,17.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,70,+1 lap,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,18,18.0,63,RUS,George Russell,Williams Mercedes,69,+2 laps,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,19,19.0,20,MAG,Kevin Magnussen,Haas Ferrari,69,+2 laps,0.0
+2019,9,Flag of Austria Austria,30 Jun,austria,race-result,20,20.0,88,KUB,Robert Kubica,Williams Mercedes,68,+3 laps,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,52,1:21:08.452,26.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,52,+24.928s,18.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,52,+30.117s,15.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,4,4.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,52,+34.692s,12.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,5,5.0,33,VER,Max Verstappen,Red Bull Racing Honda,52,+39.458s,10.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,6,6.0,55,SAI,Carlos Sainz,McLaren Renault,52,+53.639s,8.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,7,7.0,3,RIC,Daniel Ricciardo,Renault,52,+54.401s,6.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,8,8.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,52,+65.540s,4.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,9,9.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,52,+66.720s,2.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,10,10.0,27,HUL,Nico Hulkenberg,Renault,52,+72.733s,1.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,11,11.0,4,NOR,Lando Norris,McLaren Renault,52,+74.281s,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,12,12.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,52,+75.617s,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,13,13.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,52,+81.086s,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,14,14.0,63,RUS,George Russell,Williams Mercedes,51,+1 lap,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,15,15.0,88,KUB,Robert Kubica,Williams Mercedes,51,+1 lap,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,16,16.0,5,VET,Sebastian Vettel,Ferrari,51,+1 lap,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,17,17.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,51,+1 lap,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,NC,,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,18,DNF,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,9,DNF,0.0
+2019,10,Flag of Great Britain Great Britain,14 Jul,great-britain,race-result,NC,,20,MAG,Kevin Magnussen,Haas Ferrari,6,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,1,1.0,33,VER,Max Verstappen,Red Bull Racing Honda,64,1:44:31.275,26.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,64,+7.333s,18.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,3,3.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,64,+8.305s,15.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,4,4.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,64,+8.966s,12.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,5,5.0,55,SAI,Carlos Sainz,McLaren Renault,64,+9.583s,10.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,6,6.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,64,+10.052s,8.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,7,7.0,8,GRO,Romain Grosjean,Haas Ferrari,64,+16.838s,6.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,8,8.0,20,MAG,Kevin Magnussen,Haas Ferrari,64,+18.765s,4.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,9,9.0,44,HAM,Lewis Hamilton,Mercedes,64,+19.667s,2.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,10,10.0,88,KUB,Robert Kubica,Williams Mercedes,64,+24.987s,1.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,11,11.0,63,RUS,George Russell,Williams Mercedes,64,+26.404s,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,12,12.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,64,+42.214s,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,13,13.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,64,+43.849s,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,14,14.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,61,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,77,BOT,Valtteri Bottas,Mercedes,56,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,27,HUL,Nico Hulkenberg,Renault,39,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,16,LEC,Charles Leclerc,Ferrari,27,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,4,NOR,Lando Norris,McLaren Renault,25,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,3,RIC,Daniel Ricciardo,Renault,13,DNF,0.0
+2019,11,Flag of Germany Germany,28 Jul,germany,race-result,NC,,11,PER,Sergio Perez,Racing Point BWT Mercedes,1,DNF,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,70,1:35:03.796,25.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing Honda,70,+17.796s,19.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,70,+61.433s,15.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,70,+65.250s,12.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,5,5.0,55,SAI,Carlos Sainz,McLaren Renault,69,+1 lap,10.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,6,6.0,10,GAS,Pierre Gasly,Red Bull Racing Honda,69,+1 lap,8.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,7,7.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,69,+1 lap,6.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,8,8.0,77,BOT,Valtteri Bottas,Mercedes,69,+1 lap,4.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,9,9.0,4,NOR,Lando Norris,McLaren Renault,69,+1 lap,2.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,10,10.0,23,ALB,Alexander Albon,Scuderia Toro Rosso Honda,69,+1 lap,1.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,11,11.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,69,+1 lap,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,12,12.0,27,HUL,Nico Hulkenberg,Renault,69,+1 lap,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,13,13.0,20,MAG,Kevin Magnussen,Haas Ferrari,69,+1 lap,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,14,14.0,3,RIC,Daniel Ricciardo,Renault,69,+1 lap,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,15,15.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,68,+2 laps,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,68,+2 laps,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,17,17.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,68,+2 laps,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,18,18.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,68,+2 laps,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,19,19.0,88,KUB,Robert Kubica,Williams Mercedes,67,+3 laps,0.0
+2019,12,Flag of Hungary Hungary,04 Aug,hungary,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,49,DNF,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,1,1.0,16,LEC,Charles Leclerc,Ferrari,44,1:23:45.710,25.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,44,+0.981s,18.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,3,3.0,77,BOT,Valtteri Bottas,Mercedes,44,+12.585s,15.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,44,+26.422s,13.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,5,5.0,23,ALB,Alexander Albon,Red Bull Racing Honda,44,+81.325s,10.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,6,6.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,44,+84.448s,8.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,7,7.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,44,+89.657s,6.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,8,8.0,27,HUL,Nico Hulkenberg,Renault,44,+106.639s,4.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,9,9.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,44,+109.168s,2.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,10,10.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,44,+109.838s,1.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,11,11.0,4,NOR,Lando Norris,McLaren Renault,43,DNF,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,12,12.0,20,MAG,Kevin Magnussen,Haas Ferrari,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,14,14.0,3,RIC,Daniel Ricciardo,Renault,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,15,15.0,63,RUS,George Russell,Williams Mercedes,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,16,16.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,17,17.0,88,KUB,Robert Kubica,Williams Mercedes,43,+1 lap,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,18,18.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,42,DNF,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,NC,,55,SAI,Carlos Sainz,McLaren Renault,1,DNF,0.0
+2019,13,Flag of Belgium Belgium,01 Sep,belgium,race-result,NC,,33,VER,Max Verstappen,Red Bull Racing Honda,0,DNF,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,1,1.0,16,LEC,Charles Leclerc,Ferrari,53,1:15:26.665,25.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,53,+0.835s,18.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,53,+35.199s,16.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,4,4.0,3,RIC,Daniel Ricciardo,Renault,53,+45.515s,12.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,5,5.0,27,HUL,Nico Hulkenberg,Renault,53,+58.165s,10.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,6,6.0,23,ALB,Alexander Albon,Red Bull Racing Honda,53,+59.315s,8.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,7,7.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,53,+73.802s,6.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,8,8.0,33,VER,Max Verstappen,Red Bull Racing Honda,53,+74.492s,4.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,9,9.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,52,+1 lap,2.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,10,10.0,4,NOR,Lando Norris,McLaren Renault,52,+1 lap,1.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,11,11.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,12,12.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,13,13.0,5,VET,Sebastian Vettel,Ferrari,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,14,14.0,63,RUS,George Russell,Williams Mercedes,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,15,15.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,16,16.0,8,GRO,Romain Grosjean,Haas Ferrari,52,+1 lap,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,17,17.0,88,KUB,Robert Kubica,Williams Mercedes,51,+2 laps,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,NC,,20,MAG,Kevin Magnussen,Haas Ferrari,43,DNF,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,NC,,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,29,DNF,0.0
+2019,14,Flag of Italy Italy,08 Sep,italy,race-result,NC,,55,SAI,Carlos Sainz,McLaren Renault,27,DNF,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,1,1.0,5,VET,Sebastian Vettel,Ferrari,61,1:58:33.667,25.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,2,2.0,16,LEC,Charles Leclerc,Ferrari,61,+2.641s,18.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing Honda,61,+3.821s,15.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,4,4.0,44,HAM,Lewis Hamilton,Mercedes,61,+4.608s,12.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,5,5.0,77,BOT,Valtteri Bottas,Mercedes,61,+6.119s,10.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,6,6.0,23,ALB,Alexander Albon,Red Bull Racing Honda,61,+11.663s,8.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,7,7.0,4,NOR,Lando Norris,McLaren Renault,61,+14.769s,6.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,8,8.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,61,+15.547s,4.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,9,9.0,27,HUL,Nico Hulkenberg,Renault,61,+16.718s,2.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,10,10.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,61,+27.855s,1.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,11,11.0,8,GRO,Romain Grosjean,Haas Ferrari,61,+35.436s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,12,12.0,55,SAI,Carlos Sainz,McLaren Renault,61,+35.974s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,13,13.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,61,+36.419s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,14,14.0,3,RIC,Daniel Ricciardo,Renault,61,+37.660s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,15,15.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,61,+38.178s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,16,16.0,88,KUB,Robert Kubica,Williams Mercedes,61,+47.024s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,17,17.0,20,MAG,Kevin Magnussen,Haas Ferrari,61,+86.522s,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,NC,,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,49,DNF,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,NC,,11,PER,Sergio Perez,Racing Point BWT Mercedes,42,DNF,0.0
+2019,15,Flag of Singapore Singapore,22 Sep,singapore,race-result,NC,,63,RUS,George Russell,Williams Mercedes,34,DNF,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,53,1:33:38.992,26.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,2,2.0,77,BOT,Valtteri Bottas,Mercedes,53,+3.829s,18.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,53,+5.212s,15.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing Honda,53,+14.210s,12.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,5,5.0,23,ALB,Alexander Albon,Red Bull Racing Honda,53,+38.348s,10.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,6,6.0,55,SAI,Carlos Sainz,McLaren Renault,53,+45.889s,8.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,7,7.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,53,+48.728s,6.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,8,8.0,4,NOR,Lando Norris,McLaren Renault,53,+57.749s,4.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,9,9.0,20,MAG,Kevin Magnussen,Haas Ferrari,53,+58.779s,2.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,10,10.0,27,HUL,Nico Hulkenberg,Renault,53,+59.841s,1.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,11,11.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,53,+60.821s,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,12,12.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,53,+62.496s,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,13,13.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,53,+68.910s,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,14,14.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,53,+70.076s,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,15,15.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,53,+73.346s,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,NC,,88,KUB,Robert Kubica,Williams Mercedes,28,DNF,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,NC,,63,RUS,George Russell,Williams Mercedes,27,DNF,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,26,DNF,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,NC,,3,RIC,Daniel Ricciardo,Renault,24,DNF,0.0
+2019,16,Flag of Russia Russia,29 Sep,russia,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,0,DNF,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,1,1.0,77,BOT,Valtteri Bottas,Mercedes,52,1:21:46.755,25.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,52,+13.343s,18.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,52,+13.858s,16.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,4,4.0,23,ALB,Alexander Albon,Red Bull Racing Honda,52,+59.537s,12.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,5,5.0,55,SAI,Carlos Sainz,McLaren Renault,52,+69.101s,10.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,DQ,,3,RIC,Daniel Ricciardo,Renault,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,6,6.0,16,LEC,Charles Leclerc,Ferrari,51,+1 lap,8.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,7,7.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,51,+1 lap,6.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,8,8.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,51,+1 lap,4.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,DQ,,27,HUL,Nico Hulkenberg,Renault,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,9,9.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,51,+1 lap,2.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,10,10.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,51,+1 lap,1.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,11,11.0,4,NOR,Lando Norris,McLaren Renault,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,12,12.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,14,14.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,15,15.0,20,MAG,Kevin Magnussen,Haas Ferrari,51,+1 lap,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,50,+2 laps,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,17,17.0,88,KUB,Robert Kubica,Williams Mercedes,50,+2 laps,0.0
+2019,17,Flag of Japan Japan,13 Oct,japan,race-result,NC,,33,VER,Max Verstappen,Red Bull Racing Honda,14,DNF,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,71,1:36:48.904,25.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,71,+1.766s,18.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,3,3.0,77,BOT,Valtteri Bottas,Mercedes,71,+3.553s,15.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,71,+6.368s,13.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,5,5.0,23,ALB,Alexander Albon,Red Bull Racing Honda,71,+21.399s,10.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,6,6.0,33,VER,Max Verstappen,Red Bull Racing Honda,71,+68.807s,8.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,7,7.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,71,+73.819s,6.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,8,8.0,3,RIC,Daniel Ricciardo,Renault,71,+74.924s,4.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,9,9.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,70,+1 lap,2.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,10,10.0,27,HUL,Nico Hulkenberg,Renault,70,+1 lap,1.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,11,11.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,70,+1 lap,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,12,12.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,70,+1 lap,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,13,13.0,55,SAI,Carlos Sainz,McLaren Renault,70,+1 lap,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,14,14.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,70,+1 lap,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,15,15.0,20,MAG,Kevin Magnussen,Haas Ferrari,69,+2 laps,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,16,16.0,63,RUS,George Russell,Williams Mercedes,69,+2 laps,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,17,17.0,8,GRO,Romain Grosjean,Haas Ferrari,69,+2 laps,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,18,18.0,88,KUB,Robert Kubica,Williams Mercedes,69,+2 laps,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,NC,,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,58,DNF,0.0
+2019,18,Flag of Mexico Mexico,27 Oct,mexico,race-result,NC,,4,NOR,Lando Norris,McLaren Renault,48,DNF,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,1,1.0,77,BOT,Valtteri Bottas,Mercedes,56,1:33:55.653,25.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,56,+4.148s,18.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing Honda,56,+5.002s,15.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,4,4.0,16,LEC,Charles Leclerc,Ferrari,56,+52.239s,13.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,5,5.0,23,ALB,Alexander Albon,Red Bull Racing Honda,56,+78.038s,10.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,6,6.0,3,RIC,Daniel Ricciardo,Renault,56,+90.366s,8.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,7,7.0,4,NOR,Lando Norris,McLaren Renault,56,+90.764s,6.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,8,8.0,55,SAI,Carlos Sainz,McLaren Renault,55,+1 lap,4.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,9,9.0,27,HUL,Nico Hulkenberg,Renault,55,+1 lap,2.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,10,10.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,55,+1 lap,1.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,11,11.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,55,+1 lap,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,12,12.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,55,+1 lap,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,13,13.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,55,+1 lap,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,14,14.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,55,+1 lap,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,15,15.0,8,GRO,Romain Grosjean,Haas Ferrari,55,+1 lap,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,16,16.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,54,DNF,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,17,17.0,63,RUS,George Russell,Williams Mercedes,54,+2 laps,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,18,18.0,20,MAG,Kevin Magnussen,Haas Ferrari,52,DNF,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,NC,,88,KUB,Robert Kubica,Williams Mercedes,31,DNF,0.0
+2019,19,Flag of United States of America United States,03 Nov,united-states,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,7,DNF,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,1,1.0,33,VER,Max Verstappen,Red Bull Racing Honda,71,1:33:14.678,25.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,2,2.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,71,+6.077s,18.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,3,3.0,55,SAI,Carlos Sainz,McLaren Renault,71,+8.896s,15.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,4,4.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,71,+9.452s,12.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,5,5.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,71,+10.201s,10.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,6,6.0,3,RIC,Daniel Ricciardo,Renault,71,+10.541s,8.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,7,7.0,44,HAM,Lewis Hamilton,Mercedes,71,+11.139s,6.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,8,8.0,4,NOR,Lando Norris,McLaren Renault,71,+11.204s,4.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,9,9.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,71,+11.529s,2.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,10,10.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,71,+11.931s,1.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,11,11.0,20,MAG,Kevin Magnussen,Haas Ferrari,71,+12.732s,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,12,12.0,63,RUS,George Russell,Williams Mercedes,71,+13.599s,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,71,+14.247s,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,14,14.0,23,ALB,Alexander Albon,Red Bull Racing Honda,71,+14.927s,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,15,15.0,27,HUL,Nico Hulkenberg,Renault,71,+18.059s,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,16,16.0,88,KUB,Robert Kubica,Williams Mercedes,70,+1 lap,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,17,17.0,5,VET,Sebastian Vettel,Ferrari,65,DNF,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,18,18.0,16,LEC,Charles Leclerc,Ferrari,65,DNF,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,19,19.0,18,STR,Lance Stroll,Racing Point BWT Mercedes,65,DNF,0.0
+2019,20,Flag of Brazil Brazil,17 Nov,brazil,race-result,NC,,77,BOT,Valtteri Bottas,Mercedes,51,DNF,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,55,1:34:05.715,26.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing Honda,55,+16.772s,18.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,3,3.0,16,LEC,Charles Leclerc,Ferrari,55,+43.435s,15.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,4,4.0,77,BOT,Valtteri Bottas,Mercedes,55,+44.379s,12.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,55,+64.357s,10.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,6,6.0,23,ALB,Alexander Albon,Red Bull Racing Honda,55,+69.205s,8.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,7,7.0,11,PER,Sergio Perez,Racing Point BWT Mercedes,54,+1 lap,6.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,8,8.0,4,NOR,Lando Norris,McLaren Renault,54,+1 lap,4.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,9,9.0,26,KVY,Daniil Kvyat,Scuderia Toro Rosso Honda,54,+1 lap,2.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,10,10.0,55,SAI,Carlos Sainz,McLaren Renault,54,+1 lap,1.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,11,11.0,3,RIC,Daniel Ricciardo,Renault,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,12,12.0,27,HUL,Nico Hulkenberg,Renault,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,13,13.0,7,RAI,Kimi Räikkönen,Alfa Romeo Racing Ferrari,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,14,14.0,20,MAG,Kevin Magnussen,Haas Ferrari,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,15,15.0,8,GRO,Romain Grosjean,Haas Ferrari,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,16,16.0,99,GIO,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,17,17.0,63,RUS,George Russell,Williams Mercedes,54,+1 lap,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,18,18.0,10,GAS,Pierre Gasly,Scuderia Toro Rosso Honda,53,+2 laps,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,19,19.0,88,KUB,Robert Kubica,Williams Mercedes,53,+2 laps,0.0
+2019,21,Flag of United Arab Emirates Abu Dhabi,01 Dec,abu-dhabi,race-result,NC,,18,STR,Lance Stroll,Racing Point BWT Mercedes,45,DNF,0.0

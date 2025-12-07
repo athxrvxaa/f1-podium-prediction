@@ -1,0 +1,377 @@
+season,round,race_name,race_date,race_id,race_slug,position_text,position,car_number,driver_code,driver_name,team,laps,time_retired,points
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,58,1:31:54.067,25.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,58,+1.360s,18.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,58,+34.523s,15.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,4,4.0,19,MAS,Felipe Massa,Williams Mercedes,58,+38.196s,12.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,5,5.0,12,NAS,Felipe Nasr,Sauber Ferrari,58,+95.149s,10.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,6,6.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,57,+1 lap,8.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,57,+1 lap,6.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,8,8.0,9,ERI,Marcus Ericsson,Sauber Ferrari,57,+1 lap,4.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,9,9.0,55,SAI,Carlos Sainz,STR Renault,57,+1 lap,2.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,10,10.0,11,PER,Sergio Perez,Force India Mercedes,57,+1 lap,1.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,11,11.0,22,BUT,Jenson Button,McLaren Honda,56,+2 laps,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,40,DNF,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,33,VER,Max Verstappen,STR Renault,32,DNF,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,0,DNF,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,0,DNF,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,26,KVY,Daniil Kvyat,Red Bull Racing Renault,0,DNS,0.0
+2015,1,Flag of Australia Australia,15 Mar,australia,race-result,NC,,20,MAG,Kevin Magnussen,McLaren Honda,0,DNS,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,1,1.0,5,VET,Sebastian Vettel,Ferrari,56,1:41:05.793,25.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,56,+8.569s,18.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,3,3.0,6,ROS,Nico Rosberg,Mercedes,56,+12.310s,15.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,56,+53.822s,12.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,56,+70.409s,10.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,56,+73.586s,8.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,7,7.0,33,VER,Max Verstappen,STR Renault,56,+97.762s,6.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,8,8.0,55,SAI,Carlos Sainz,STR Renault,55,+1 lap,4.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,9,9.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,55,+1 lap,2.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,10,10.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,55,+1 lap,1.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,11,11.0,8,GRO,Romain Grosjean,Lotus Mercedes,55,+1 lap,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,12,12.0,12,NAS,Felipe Nasr,Sauber Ferrari,55,+1 lap,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,13,13.0,11,PER,Sergio Perez,Force India Mercedes,55,+1 lap,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,14,14.0,27,HUL,Nico Hulkenberg,Force India Mercedes,55,+1 lap,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,15,15.0,98,MER,Roberto Merhi,Marussia Ferrari,53,+3 laps,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,47,DNF,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,41,DNF,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,21,DNF,0.0
+2015,2,Flag of Malaysia Malaysia,29 Mar,malaysia,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,3,DNF,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,56,1:39:42.008,25.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,56,+0.714s,18.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,56,+2.988s,15.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,56,+3.835s,12.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,5,5.0,19,MAS,Felipe Massa,Williams Mercedes,56,+8.544s,10.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,6,6.0,77,BOT,Valtteri Bottas,Williams Mercedes,56,+9.885s,8.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,7,7.0,8,GRO,Romain Grosjean,Lotus Mercedes,56,+19.008s,6.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,8,8.0,12,NAS,Felipe Nasr,Sauber Ferrari,56,+22.625s,4.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,9,9.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,56,+32.117s,2.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,10,10.0,9,ERI,Marcus Ericsson,Sauber Ferrari,55,+1 lap,1.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,11,11.0,11,PER,Sergio Perez,Force India Mercedes,55,+1 lap,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,12,12.0,14,ALO,Fernando Alonso,McLaren Honda,55,+1 lap,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,13,13.0,55,SAI,Carlos Sainz,STR Renault,55,+1 lap,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,55,+1 lap,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,15,15.0,28,STE,Will Stevens,Marussia Ferrari,54,+2 laps,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,16,16.0,98,MER,Roberto Merhi,Marussia Ferrari,54,+2 laps,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,17,17.0,33,VER,Max Verstappen,STR Renault,52,DNF,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,49,DNF,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,NC,,26,KVY,Daniil Kvyat,Red Bull Racing Renault,15,DNF,0.0
+2015,3,Flag of People’s Republic of China China,12 Apr,china,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,9,DNF,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,57,1:35:05.809,25.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,2,2.0,7,RAI,Kimi Räikkönen,Ferrari,57,+3.380s,18.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,3,3.0,6,ROS,Nico Rosberg,Mercedes,57,+6.033s,15.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,4,4.0,77,BOT,Valtteri Bottas,Williams Mercedes,57,+42.957s,12.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,57,+43.989s,10.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,6,6.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,57,+61.751s,8.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,7,7.0,8,GRO,Romain Grosjean,Lotus Mercedes,57,+84.763s,6.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,56,+1 lap,4.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,9,9.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,56,+1 lap,2.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,10,10.0,19,MAS,Felipe Massa,Williams Mercedes,56,+1 lap,1.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,11,11.0,14,ALO,Fernando Alonso,McLaren Honda,56,+1 lap,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,12,12.0,12,NAS,Felipe Nasr,Sauber Ferrari,56,+1 lap,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,13,13.0,27,HUL,Nico Hulkenberg,Force India Mercedes,56,+1 lap,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,56,+1 lap,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,15,15.0,13,MAL,Pastor Maldonado,Lotus Mercedes,56,+1 lap,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,16,16.0,28,STE,Will Stevens,Marussia Ferrari,55,+2 laps,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,17,17.0,98,MER,Roberto Merhi,Marussia Ferrari,54,+3 laps,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,NC,,33,VER,Max Verstappen,STR Renault,34,DNF,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,29,DNF,0.0
+2015,4,Flag of Bahrain Bahrain,19 Apr,bahrain,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,0,DNS,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,66,1:41:12.555,25.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,66,+17.551s,18.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,66,+45.342s,15.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,4,4.0,77,BOT,Valtteri Bottas,Williams Mercedes,66,+59.217s,12.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,5,5.0,7,RAI,Kimi Räikkönen,Ferrari,66,+60.002s,10.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,66,+81.314s,8.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,7,7.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,65,+1 lap,6.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,8,8.0,8,GRO,Romain Grosjean,Lotus Mercedes,65,+1 lap,4.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,9,9.0,55,SAI,Carlos Sainz,STR Renault,65,+1 lap,2.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,10,10.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,65,+1 lap,1.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,11,11.0,33,VER,Max Verstappen,STR Renault,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,12,12.0,12,NAS,Felipe Nasr,Sauber Ferrari,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,13,13.0,11,PER,Sergio Perez,Force India Mercedes,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,15,15.0,27,HUL,Nico Hulkenberg,Force India Mercedes,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,16,16.0,22,BUT,Jenson Button,McLaren Honda,65,+1 lap,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,17,17.0,28,STE,Will Stevens,Marussia Ferrari,63,+3 laps,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,18,18.0,98,MER,Roberto Merhi,Marussia Ferrari,62,+4 laps,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,45,DNF,0.0
+2015,5,Flag of Spain Spain,10 May,spain,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,26,DNF,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,78,1:49:18.420,25.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,78,+4.486s,18.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,78,+6.053s,15.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,4,4.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,78,+11.965s,12.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,5,5.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,78,+13.608s,10.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,78,+14.345s,8.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,7,7.0,11,PER,Sergio Perez,Force India Mercedes,78,+15.013s,6.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,8,8.0,22,BUT,Jenson Button,McLaren Honda,78,+16.063s,4.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,9,9.0,12,NAS,Felipe Nasr,Sauber Ferrari,78,+23.626s,2.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,10,10.0,55,SAI,Carlos Sainz,STR Renault,78,+25.056s,1.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,11,11.0,27,HUL,Nico Hulkenberg,Force India Mercedes,78,+26.232s,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,12,12.0,8,GRO,Romain Grosjean,Lotus Mercedes,78,+28.415s,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,13,13.0,9,ERI,Marcus Ericsson,Sauber Ferrari,78,+31.159s,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,14,14.0,77,BOT,Valtteri Bottas,Williams Mercedes,78,+45.789s,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,15,15.0,19,MAS,Felipe Massa,Williams Mercedes,77,+1 lap,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,16,16.0,98,MER,Roberto Merhi,Marussia Ferrari,76,+2 laps,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,17,17.0,28,STE,Will Stevens,Marussia Ferrari,76,+2 laps,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,NC,,33,VER,Max Verstappen,STR Renault,62,DNF,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,41,DNF,0.0
+2015,6,Flag of Monaco Monaco,24 May,monaco,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,5,DNF,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,70,1:31:53.145,25.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,70,+2.285s,18.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,3,3.0,77,BOT,Valtteri Bottas,Williams Mercedes,70,+40.666s,15.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,70,+45.625s,12.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,70,+49.903s,10.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,70,+56.381s,8.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,7,7.0,13,MAL,Pastor Maldonado,Lotus Mercedes,70,+66.664s,6.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,8,8.0,27,HUL,Nico Hulkenberg,Force India Mercedes,69,+1 lap,4.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,9,9.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,69,+1 lap,2.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,10,10.0,8,GRO,Romain Grosjean,Lotus Mercedes,69,+1 lap,1.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,11,11.0,11,PER,Sergio Perez,Force India Mercedes,69,+1 lap,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,12,12.0,55,SAI,Carlos Sainz,STR Renault,69,+1 lap,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,13,13.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,69,+1 lap,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,69,+1 lap,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,15,15.0,33,VER,Max Verstappen,STR Renault,69,+1 lap,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,16,16.0,12,NAS,Felipe Nasr,Sauber Ferrari,68,+2 laps,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,17,17.0,28,STE,Will Stevens,Marussia Ferrari,66,+4 laps,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,NC,,98,MER,Roberto Merhi,Marussia Ferrari,57,DNF,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,54,DNF,0.0
+2015,7,Flag of Canada Canada,07 Jun,canada,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,44,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,71,1:30:16.930,25.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,71,+8.800s,18.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,3,3.0,19,MAS,Felipe Massa,Williams Mercedes,71,+17.573s,15.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,71,+18.181s,12.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,71,+53.604s,10.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,6,6.0,27,HUL,Nico Hulkenberg,Force India Mercedes,71,+64.075s,8.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,7,7.0,13,MAL,Pastor Maldonado,Lotus Mercedes,70,+1 lap,6.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,8,8.0,33,VER,Max Verstappen,STR Renault,70,+1 lap,4.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,9,9.0,11,PER,Sergio Perez,Force India Mercedes,70,+1 lap,2.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,10,10.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,70,+1 lap,1.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,11,11.0,12,NAS,Felipe Nasr,Sauber Ferrari,70,+1 lap,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,12,12.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,70,+1 lap,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,13,13.0,9,ERI,Marcus Ericsson,Sauber Ferrari,69,+2 laps,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,14,14.0,98,MER,Roberto Merhi,Marussia Ferrari,68,+3 laps,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,35,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,35,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,8,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,28,STE,Will Stevens,Marussia Ferrari,1,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,0,DNF,0.0
+2015,8,Flag of Austria Austria,21 Jun,austria,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,0,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,52,1:31:27.729,25.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,52,+10.956s,18.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,52,+25.443s,15.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,4,4.0,19,MAS,Felipe Massa,Williams Mercedes,52,+36.839s,12.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,52,+63.194s,10.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,6,6.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,52,+63.955s,8.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,52,+78.744s,6.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,8,8.0,7,RAI,Kimi Räikkönen,Ferrari,51,+1 lap,4.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,9,9.0,11,PER,Sergio Perez,Force India Mercedes,51,+1 lap,2.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,10,10.0,14,ALO,Fernando Alonso,McLaren Honda,51,+1 lap,1.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,11,11.0,9,ERI,Marcus Ericsson,Sauber Ferrari,51,+1 lap,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,12,12.0,98,MER,Roberto Merhi,Marussia Ferrari,49,+3 laps,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,13,13.0,28,STE,Will Stevens,Marussia Ferrari,49,+3 laps,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,31,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,21,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,33,VER,Max Verstappen,STR Renault,3,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,0,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,0,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,0,DNF,0.0
+2015,9,Flag of Great Britain Great Britain,05 Jul,great-britain,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,0,DNS,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,1,1.0,5,VET,Sebastian Vettel,Ferrari,69,1:46:09.985,25.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,2,2.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,69,+15.748s,18.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,3,3.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,69,+25.084s,15.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,4,4.0,33,VER,Max Verstappen,STR Renault,69,+44.251s,12.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,5,5.0,14,ALO,Fernando Alonso,McLaren Honda,69,+49.079s,10.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,6,6.0,44,HAM,Lewis Hamilton,Mercedes,69,+52.025s,8.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,7,7.0,8,GRO,Romain Grosjean,Lotus Mercedes,69,+58.578s,6.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,8,8.0,6,ROS,Nico Rosberg,Mercedes,69,+58.876s,4.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,69,+67.028s,2.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,10,10.0,9,ERI,Marcus Ericsson,Sauber Ferrari,69,+69.130s,1.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,11,11.0,12,NAS,Felipe Nasr,Sauber Ferrari,69,+73.458s,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,12,12.0,19,MAS,Felipe Massa,Williams Mercedes,69,+74.278s,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,13,13.0,77,BOT,Valtteri Bottas,Williams Mercedes,69,+80.228s,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,14,14.0,13,MAL,Pastor Maldonado,Lotus Mercedes,69,+85.142s,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,15,15.0,98,MER,Roberto Merhi,Marussia Ferrari,67,+2 laps,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,16,16.0,28,STE,Will Stevens,Marussia Ferrari,65,DNF,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,60,DNF,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,55,DNF,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,NC,,11,PER,Sergio Perez,Force India Mercedes,53,DNF,0.0
+2015,10,Flag of Hungary Hungary,26 Jul,hungary,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,41,DNF,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,43,1:23:40.387,25.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,43,+2.058s,18.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,3,3.0,8,GRO,Romain Grosjean,Lotus Mercedes,43,+37.988s,15.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,4,4.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,43,+45.692s,12.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,5,5.0,11,PER,Sergio Perez,Force India Mercedes,43,+53.997s,10.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,43,+55.283s,8.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,7,7.0,7,RAI,Kimi Räikkönen,Ferrari,43,+55.703s,6.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,8,8.0,33,VER,Max Verstappen,STR Renault,43,+56.076s,4.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,9,9.0,77,BOT,Valtteri Bottas,Williams Mercedes,43,+61.040s,2.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,10,10.0,9,ERI,Marcus Ericsson,Sauber Ferrari,43,+91.234s,1.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,11,11.0,12,NAS,Felipe Nasr,Sauber Ferrari,43,+102.311s,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,12,12.0,5,VET,Sebastian Vettel,Ferrari,42,DNF,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,13,13.0,14,ALO,Fernando Alonso,McLaren Honda,42,+1 lap,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,42,+1 lap,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,15,15.0,98,MER,Roberto Merhi,Marussia Ferrari,42,+1 lap,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,16,16.0,28,STE,Will Stevens,Marussia Ferrari,42,+1 lap,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,32,DNF,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,NC,,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,19,DNF,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,2,DNF,0.0
+2015,11,Flag of Belgium Belgium,23 Aug,belgium,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,0,DNS,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,53,1:18:00.688,25.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,53,+25.042s,18.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,3,3.0,19,MAS,Felipe Massa,Williams Mercedes,53,+47.635s,15.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,4,4.0,77,BOT,Valtteri Bottas,Williams Mercedes,53,+47.996s,12.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,5,5.0,7,RAI,Kimi Räikkönen,Ferrari,53,+68.860s,10.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,6,6.0,11,PER,Sergio Perez,Force India Mercedes,53,+72.783s,8.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,52,+1 lap,6.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,8,8.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,52,+1 lap,4.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,9,9.0,9,ERI,Marcus Ericsson,Sauber Ferrari,52,+1 lap,2.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,10,10.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,52,+1 lap,1.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,11,11.0,55,SAI,Carlos Sainz,STR Renault,52,+1 lap,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,12,12.0,33,VER,Max Verstappen,STR Renault,52,+1 lap,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,13,13.0,12,NAS,Felipe Nasr,Sauber Ferrari,52,+1 lap,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,52,+1 lap,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,15,15.0,28,STE,Will Stevens,Marussia Ferrari,51,+2 laps,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,16,16.0,98,MER,Roberto Merhi,Marussia Ferrari,51,+2 laps,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,17,17.0,6,ROS,Nico Rosberg,Mercedes,50,DNF,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,18,18.0,14,ALO,Fernando Alonso,McLaren Honda,47,DNF,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,1,DNF,0.0
+2015,12,Flag of Italy Italy,06 Sep,italy,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,1,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,1,1.0,5,VET,Sebastian Vettel,Ferrari,61,2:01:22.118,25.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,2,2.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,61,+1.478s,18.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,3,3.0,7,RAI,Kimi Räikkönen,Ferrari,61,+17.154s,15.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,4,4.0,6,ROS,Nico Rosberg,Mercedes,61,+24.720s,12.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,61,+34.204s,10.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,6,6.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,61,+35.508s,8.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,7,7.0,11,PER,Sergio Perez,Force India Mercedes,61,+50.836s,6.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,8,8.0,33,VER,Max Verstappen,STR Renault,61,+51.450s,4.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,9,9.0,55,SAI,Carlos Sainz,STR Renault,61,+52.860s,2.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,10,10.0,12,NAS,Felipe Nasr,Sauber Ferrari,61,+90.045s,1.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,11,11.0,9,ERI,Marcus Ericsson,Sauber Ferrari,61,+97.507s,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,12,12.0,13,MAL,Pastor Maldonado,Lotus Mercedes,61,+97.718s,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,13,13.0,8,GRO,Romain Grosjean,Lotus Mercedes,59,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,14,14.0,53,RSI,Alexander Rossi,Marussia Ferrari,59,+2 laps,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,15,15.0,28,STE,Will Stevens,Marussia Ferrari,59,+2 laps,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,52,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,33,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,NC,,44,HAM,Lewis Hamilton,Mercedes,32,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,NC,,19,MAS,Felipe Massa,Williams Mercedes,30,DNF,0.0
+2015,13,Flag of Singapore Singapore,20 Sep,singapore,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,12,DNF,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,53,1:28:06.508,25.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,53,+18.964s,18.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,53,+20.850s,15.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,53,+33.768s,12.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,53,+36.746s,10.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,6,6.0,27,HUL,Nico Hulkenberg,Force India Mercedes,53,+55.559s,8.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,7,7.0,8,GRO,Romain Grosjean,Lotus Mercedes,53,+72.298s,6.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,8,8.0,13,MAL,Pastor Maldonado,Lotus Mercedes,53,+73.575s,4.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,9,9.0,33,VER,Max Verstappen,STR Renault,53,+95.315s,2.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,10,10.0,55,SAI,Carlos Sainz,STR Renault,52,+1 lap,1.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,11,11.0,14,ALO,Fernando Alonso,McLaren Honda,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,12,12.0,11,PER,Sergio Perez,Force India Mercedes,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,13,13.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,15,15.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,16,16.0,22,BUT,Jenson Button,McLaren Honda,52,+1 lap,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,17,17.0,19,MAS,Felipe Massa,Williams Mercedes,51,+2 laps,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,18,18.0,53,RSI,Alexander Rossi,Marussia Ferrari,51,+2 laps,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,19,19.0,28,STE,Will Stevens,Marussia Ferrari,50,+3 laps,0.0
+2015,14,Flag of Japan Japan,27 Sep,japan,race-result,20,20.0,12,NAS,Felipe Nasr,Sauber Ferrari,49,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,53,1:37:11.024,25.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,53,+5.953s,18.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,3,3.0,11,PER,Sergio Perez,Force India Mercedes,53,+28.918s,15.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,4,4.0,19,MAS,Felipe Massa,Williams Mercedes,53,+38.831s,12.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,5,5.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,53,+47.566s,10.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,6,6.0,12,NAS,Felipe Nasr,Sauber Ferrari,53,+56.508s,8.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,7,7.0,13,MAL,Pastor Maldonado,Lotus Mercedes,53,+61.088s,6.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,8,8.0,7,RAI,Kimi Räikkönen,Ferrari,53,+72.358s,4.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,53,+79.467s,2.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,10,10.0,33,VER,Max Verstappen,STR Renault,53,+88.424s,1.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,11,11.0,14,ALO,Fernando Alonso,McLaren Honda,53,+91.210s,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,12,12.0,77,BOT,Valtteri Bottas,Williams Mercedes,52,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,13,13.0,98,MER,Roberto Merhi,Marussia Ferrari,52,+1 lap,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,14,14.0,28,STE,Will Stevens,Marussia Ferrari,51,+2 laps,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,15,15.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,47,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,45,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,11,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,NC,,6,ROS,Nico Rosberg,Mercedes,7,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,0,DNF,0.0
+2015,15,Flag of Russia Russia,11 Oct,russia,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,0,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,56,1:50:52.703,25.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,56,+2.850s,18.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,56,+3.381s,15.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,4,4.0,33,VER,Max Verstappen,STR Renault,56,+22.359s,12.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,5,5.0,11,PER,Sergio Perez,Force India Mercedes,56,+24.413s,10.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,6,6.0,22,BUT,Jenson Button,McLaren Honda,56,+28.058s,8.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,7,7.0,55,SAI,Carlos Sainz,STR Renault,56,+30.619s,6.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,8,8.0,13,MAL,Pastor Maldonado,Lotus Mercedes,56,+32.273s,4.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,9,9.0,12,NAS,Felipe Nasr,Sauber Ferrari,56,+40.257s,2.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,10,10.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,56,+53.371s,1.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,11,11.0,14,ALO,Fernando Alonso,McLaren Honda,56,+54.816s,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,12,12.0,53,RSI,Alexander Rossi,Marussia Ferrari,56,+75.277s,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,26,KVY,Daniil Kvyat,Red Bull Racing Renault,41,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,35,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,25,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,25,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,19,MAS,Felipe Massa,Williams Mercedes,23,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,8,GRO,Romain Grosjean,Lotus Mercedes,10,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,77,BOT,Valtteri Bottas,Williams Mercedes,5,DNF,0.0
+2015,16,Flag of United States of America United States,25 Oct,united-states,race-result,NC,,28,STE,Will Stevens,Marussia Ferrari,1,DNF,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,71,1:42:35.038,25.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,71,+1.954s,18.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,3,3.0,77,BOT,Valtteri Bottas,Williams Mercedes,71,+14.592s,15.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,4,4.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,71,+16.572s,12.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,5,5.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,71,+19.682s,10.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,71,+21.493s,8.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,71,+25.860s,6.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,71,+34.343s,4.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,9,9.0,33,VER,Max Verstappen,STR Renault,71,+35.229s,2.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,10,10.0,8,GRO,Romain Grosjean,Lotus Mercedes,71,+37.934s,1.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,11,11.0,13,MAL,Pastor Maldonado,Lotus Mercedes,71,+38.538s,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,12,12.0,9,ERI,Marcus Ericsson,Sauber Ferrari,71,+40.180s,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,13,13.0,55,SAI,Carlos Sainz,STR Renault,71,+48.772s,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,71,+49.214s,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,15,15.0,53,RSI,Alexander Rossi,Marussia Ferrari,69,+2 laps,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,16,16.0,28,STE,Will Stevens,Marussia Ferrari,69,+2 laps,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,57,DNF,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,50,DNF,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,21,DNF,0.0
+2015,17,Flag of Mexico Mexico,01 Nov,mexico,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,1,DNF,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,71,1:31:09.090,25.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,71,+7.756s,18.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,71,+14.244s,15.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,71,+47.543s,12.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,70,+1 lap,10.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,6,6.0,27,HUL,Nico Hulkenberg,Force India Mercedes,70,+1 lap,8.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,7,7.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,70,+1 lap,6.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,EX,,19,MAS,Felipe Massa,Williams Mercedes,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,8,8.0,8,GRO,Romain Grosjean,Lotus Mercedes,70,+1 lap,4.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,9,9.0,33,VER,Max Verstappen,STR Renault,70,+1 lap,2.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,10,10.0,13,MAL,Pastor Maldonado,Lotus Mercedes,70,+1 lap,1.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,11,11.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,12,12.0,11,PER,Sergio Perez,Force India Mercedes,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,13,13.0,12,NAS,Felipe Nasr,Sauber Ferrari,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,15,15.0,14,ALO,Fernando Alonso,McLaren Honda,70,+1 lap,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,16,16.0,9,ERI,Marcus Ericsson,Sauber Ferrari,69,+2 laps,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,17,17.0,28,STE,Will Stevens,Marussia Ferrari,67,+4 laps,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,18,18.0,53,RSI,Alexander Rossi,Marussia Ferrari,67,+4 laps,0.0
+2015,18,Flag of Brazil Brazil,15 Nov,brazil,race-result,NC,,55,SAI,Carlos Sainz,STR Renault,0,DNF,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,55,1:38:30.175,25.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,55,+8.271s,18.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,3,3.0,7,RAI,Kimi Räikkönen,Ferrari,55,+19.430s,15.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,55,+43.735s,12.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,5,5.0,11,PER,Sergio Perez,Force India Mercedes,55,+63.952s,10.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,6,6.0,3,RIC,Daniel Ricciardo,Red Bull Racing Renault,55,+65.010s,8.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,55,+93.618s,6.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,8,8.0,19,MAS,Felipe Massa,Williams Mercedes,55,+97.751s,4.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,9,9.0,8,GRO,Romain Grosjean,Lotus Mercedes,55,+98.201s,2.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,10,10.0,26,KVY,Daniil Kvyat,Red Bull Racing Renault,55,+102.371s,1.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,11,11.0,55,SAI,Carlos Sainz,STR Renault,55,+103.525s,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,12,12.0,22,BUT,Jenson Button,McLaren Honda,54,+1 lap,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,13,13.0,77,BOT,Valtteri Bottas,Williams Mercedes,54,+1 lap,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,54,+1 lap,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,15,15.0,12,NAS,Felipe Nasr,Sauber Ferrari,54,+1 lap,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,16,16.0,33,VER,Max Verstappen,STR Renault,54,+1 lap,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,17,17.0,14,ALO,Fernando Alonso,McLaren Honda,53,+2 laps,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,18,18.0,28,STE,Will Stevens,Marussia Ferrari,53,+2 laps,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,19,19.0,98,MER,Roberto Merhi,Marussia Ferrari,52,+3 laps,0.0
+2015,19,Flag of United Arab Emirates Abu Dhabi,29 Nov,abu-dhabi,race-result,NC,,13,MAL,Pastor Maldonado,Lotus Mercedes,0,DNF,0.0

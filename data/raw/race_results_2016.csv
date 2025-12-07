@@ -1,0 +1,463 @@
+season,round,race_name,race_date,race_id,race_slug,position_text,position,car_number,driver_code,driver_name,team,laps,time_retired,points
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,57,1:48:15.565,25.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,57,+8.060s,18.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,57,+9.643s,15.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,4,4.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,57,+24.330s,12.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,5,5.0,19,MAS,Felipe Massa,Williams Mercedes,57,+58.979s,10.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,6,6.0,8,GRO,Romain Grosjean,Haas Ferrari,57,+72.081s,8.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,57,+74.199s,6.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,8,8.0,77,BOT,Valtteri Bottas,Williams Mercedes,57,+75.153s,4.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,9,9.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,57,+75.680s,2.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,10,10.0,33,VER,Max Verstappen,Toro Rosso Ferrari,57,+76.833s,1.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,11,11.0,30,PAL,Jolyon Palmer,Renault,57,+83.399s,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,12,12.0,20,MAG,Kevin Magnussen,Renault,57,+85.606s,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,13,13.0,11,PER,Sergio Perez,Force India Mercedes,57,+91.699s,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,14,14.0,22,BUT,Jenson Button,McLaren Honda,56,+1 lap,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,15,15.0,12,NAS,Felipe Nasr,Sauber Ferrari,56,+1 lap,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,16,16.0,94,WEH,Pascal Wehrlein,MRT Mercedes,56,+1 lap,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,38,DNF,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,21,DNF,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,88,HAR,Rio Haryanto,MRT Mercedes,17,DNF,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,21,GUT,Esteban Gutierrez,Haas Ferrari,16,DNF,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,16,DNF,0.0
+2016,1,Flag of Australia Australia,20 Mar,australia,race-result,NC,,26,KVY,Daniil Kvyat,Red Bull Racing TAG Heuer,0,DNS,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,57,1:33:34.696,25.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,2,2.0,7,RAI,Kimi Räikkönen,Ferrari,57,+10.282s,18.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,57,+30.148s,15.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,4,4.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,57,+62.494s,12.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,5,5.0,8,GRO,Romain Grosjean,Haas Ferrari,57,+78.299s,10.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,6,6.0,33,VER,Max Verstappen,Toro Rosso Ferrari,57,+80.929s,8.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,7,7.0,26,KVY,Daniil Kvyat,Red Bull Racing TAG Heuer,56,+1 lap,6.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,8,8.0,19,MAS,Felipe Massa,Williams Mercedes,56,+1 lap,4.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,9,9.0,77,BOT,Valtteri Bottas,Williams Mercedes,56,+1 lap,2.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,10,10.0,47,VAN,Stoffel Vandoorne,McLaren Honda,56,+1 lap,1.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,11,11.0,20,MAG,Kevin Magnussen,Renault,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,12,12.0,9,ERI,Marcus Ericsson,Sauber Ferrari,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,13,13.0,94,WEH,Pascal Wehrlein,MRT Mercedes,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,14,14.0,12,NAS,Felipe Nasr,Sauber Ferrari,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,15,15.0,27,HUL,Nico Hulkenberg,Force India Mercedes,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,16,16.0,11,PER,Sergio Perez,Force India Mercedes,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,17,17.0,88,HAR,Rio Haryanto,MRT Mercedes,56,+1 lap,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,NC,,55,SAI,Carlos Sainz,Toro Rosso Ferrari,29,DNF,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,NC,,21,GUT,Esteban Gutierrez,Haas Ferrari,9,DNF,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,6,DNF,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,0,DNS,0.0
+2016,2,Flag of Bahrain Bahrain,03 Apr,bahrain,race-result,NC,,30,PAL,Jolyon Palmer,Renault,0,DNS,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,56,1:38:53.891,25.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,56,+37.776s,18.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,3,3.0,26,KVY,Daniil Kvyat,Red Bull Racing TAG Heuer,56,+45.936s,15.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,4,4.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,56,+52.688s,12.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,5,5.0,7,RAI,Kimi Räikkönen,Ferrari,56,+65.872s,10.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,6,6.0,19,MAS,Felipe Massa,Williams Mercedes,56,+75.511s,8.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,7,7.0,44,HAM,Lewis Hamilton,Mercedes,56,+78.230s,6.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,8,8.0,33,VER,Max Verstappen,Toro Rosso Ferrari,56,+79.268s,4.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,9,9.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,56,+84.127s,2.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,10,10.0,77,BOT,Valtteri Bottas,Williams Mercedes,56,+86.192s,1.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,11,11.0,11,PER,Sergio Perez,Force India Mercedes,56,+94.283s,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,12,12.0,14,ALO,Fernando Alonso,McLaren Honda,56,+97.253s,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,13,13.0,22,BUT,Jenson Button,McLaren Honda,56,+101.990s,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,14,14.0,21,GUT,Esteban Gutierrez,Haas Ferrari,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,15,15.0,27,HUL,Nico Hulkenberg,Force India Mercedes,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,16,16.0,9,ERI,Marcus Ericsson,Sauber Ferrari,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,17,17.0,20,MAG,Kevin Magnussen,Renault,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,18,18.0,94,WEH,Pascal Wehrlein,MRT Mercedes,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,19,19.0,8,GRO,Romain Grosjean,Haas Ferrari,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,20,20.0,12,NAS,Felipe Nasr,Sauber Ferrari,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,21,21.0,88,HAR,Rio Haryanto,MRT Mercedes,55,+1 lap,0.0
+2016,3,Flag of People’s Republic of China China,17 Apr,china,race-result,22,22.0,30,PAL,Jolyon Palmer,Renault,55,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,53,1:32:41.997,25.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,53,+25.022s,18.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,3,3.0,7,RAI,Kimi Räikkönen,Ferrari,53,+31.998s,15.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,4,4.0,77,BOT,Valtteri Bottas,Williams Mercedes,53,+50.217s,12.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,5,5.0,19,MAS,Felipe Massa,Williams Mercedes,53,+74.427s,10.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,6,6.0,14,ALO,Fernando Alonso,McLaren Honda,52,+1 lap,8.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,7,7.0,20,MAG,Kevin Magnussen,Renault,52,+1 lap,6.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,8,8.0,8,GRO,Romain Grosjean,Haas Ferrari,52,+1 lap,4.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,9,9.0,11,PER,Sergio Perez,Force India Mercedes,52,+1 lap,2.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,10,10.0,22,BUT,Jenson Button,McLaren Honda,52,+1 lap,1.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,11,11.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,12,12.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,13,13.0,30,PAL,Jolyon Palmer,Renault,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,15,15.0,26,KVY,Daniil Kvyat,Red Bull Racing TAG Heuer,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,16,16.0,12,NAS,Felipe Nasr,Sauber Ferrari,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,17,17.0,21,GUT,Esteban Gutierrez,Haas Ferrari,52,+1 lap,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,18,18.0,94,WEH,Pascal Wehrlein,MRT Mercedes,51,+2 laps,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,NC,,33,VER,Max Verstappen,Toro Rosso Ferrari,33,DNF,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,0,DNF,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,0,DNF,0.0
+2016,4,Flag of Russia Russia,01 May,russia,race-result,NC,,88,HAR,Rio Haryanto,MRT Mercedes,0,DNF,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,1,1.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,66,1:41:40.017,25.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,2,2.0,7,RAI,Kimi Räikkönen,Ferrari,66,+0.616s,18.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,66,+5.581s,15.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,4,4.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,66,+43.950s,12.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,66,+45.271s,10.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,6,6.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,66,+61.395s,8.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,7,7.0,11,PER,Sergio Perez,Force India Mercedes,66,+79.538s,6.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,8,8.0,19,MAS,Felipe Massa,Williams Mercedes,66,+80.707s,4.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,65,+1 lap,2.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,10,10.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,65,+1 lap,1.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,11,11.0,21,GUT,Esteban Gutierrez,Haas Ferrari,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,12,12.0,9,ERI,Marcus Ericsson,Sauber Ferrari,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,13,13.0,30,PAL,Jolyon Palmer,Renault,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,14,14.0,12,NAS,Felipe Nasr,Sauber Ferrari,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,15,15.0,20,MAG,Kevin Magnussen,Renault,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,16,16.0,94,WEH,Pascal Wehrlein,MRT Mercedes,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,17,17.0,88,HAR,Rio Haryanto,MRT Mercedes,65,+1 lap,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,56,DNF,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,45,DNF,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,20,DNF,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,NC,,44,HAM,Lewis Hamilton,Mercedes,0,DNF,0.0
+2016,5,Flag of Spain Spain,15 May,spain,race-result,NC,,6,ROS,Nico Rosberg,Mercedes,0,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,78,1:59:29.133,25.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,2,2.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,78,+7.252s,18.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,3,3.0,11,PER,Sergio Perez,Force India Mercedes,78,+13.825s,15.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,78,+15.846s,12.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,5,5.0,14,ALO,Fernando Alonso,McLaren Honda,78,+85.076s,10.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,6,6.0,27,HUL,Nico Hulkenberg,Force India Mercedes,78,+92.999s,8.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,7,7.0,6,ROS,Nico Rosberg,Mercedes,78,+93.290s,6.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,8,8.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,77,+1 lap,4.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,77,+1 lap,2.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,10,10.0,19,MAS,Felipe Massa,Williams Mercedes,77,+1 lap,1.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,11,11.0,21,GUT,Esteban Gutierrez,Haas Ferrari,77,+1 lap,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,12,12.0,77,BOT,Valtteri Bottas,Williams Mercedes,77,+1 lap,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,76,+2 laps,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,14,14.0,94,WEH,Pascal Wehrlein,MRT Mercedes,76,+2 laps,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,15,15.0,88,HAR,Rio Haryanto,MRT Mercedes,74,+4 laps,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,51,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,48,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,34,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,20,MAG,Kevin Magnussen,Renault,32,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,18,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,10,DNF,0.0
+2016,6,Flag of Monaco Monaco,29 May,monaco,race-result,NC,,30,PAL,Jolyon Palmer,Renault,7,DNF,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,70,1:31:05.296,25.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,70,+5.011s,18.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,3,3.0,77,BOT,Valtteri Bottas,Williams Mercedes,70,+46.422s,15.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,70,+53.020s,12.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,5,5.0,6,ROS,Nico Rosberg,Mercedes,70,+62.093s,10.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,70,+63.017s,8.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,7,7.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,70,+63.634s,6.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,8,8.0,27,HUL,Nico Hulkenberg,Force India Mercedes,69,+1 lap,4.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,9,9.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,69,+1 lap,2.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,10,10.0,11,PER,Sergio Perez,Force India Mercedes,69,+1 lap,1.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,11,11.0,14,ALO,Fernando Alonso,McLaren Honda,69,+1 lap,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,12,12.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,69,+1 lap,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,13,13.0,21,GUT,Esteban Gutierrez,Haas Ferrari,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,14,14.0,8,GRO,Romain Grosjean,Haas Ferrari,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,15,15.0,9,ERI,Marcus Ericsson,Sauber Ferrari,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,16,16.0,20,MAG,Kevin Magnussen,Renault,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,17,17.0,94,WEH,Pascal Wehrlein,MRT Mercedes,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,18,18.0,12,NAS,Felipe Nasr,Sauber Ferrari,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,19,19.0,88,HAR,Rio Haryanto,MRT Mercedes,68,+2 laps,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,NC,,19,MAS,Felipe Massa,Williams Mercedes,35,DNF,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,NC,,30,PAL,Jolyon Palmer,Renault,16,DNF,0.0
+2016,7,Flag of Canada Canada,12 Jun,canada,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,9,DNF,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,51,1:32:52.366,25.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,2,2.0,5,VET,Sebastian Vettel,Ferrari,51,+16.696s,18.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,3,3.0,11,PER,Sergio Perez,Force India Mercedes,51,+25.241s,15.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,51,+33.102s,12.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,5,5.0,44,HAM,Lewis Hamilton,Mercedes,51,+56.335s,10.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,6,6.0,77,BOT,Valtteri Bottas,Williams Mercedes,51,+60.886s,8.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,7,7.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,51,+69.229s,6.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,8,8.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,51,+70.696s,4.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,9,9.0,27,HUL,Nico Hulkenberg,Force India Mercedes,51,+77.708s,2.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,10,10.0,19,MAS,Felipe Massa,Williams Mercedes,51,+85.375s,1.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,11,11.0,22,BUT,Jenson Button,McLaren Honda,51,+104.817s,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,12,12.0,12,NAS,Felipe Nasr,Sauber Ferrari,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,14,14.0,20,MAG,Kevin Magnussen,Renault,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,15,15.0,30,PAL,Jolyon Palmer,Renault,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,16,16.0,21,GUT,Esteban Gutierrez,Haas Ferrari,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,17,17.0,9,ERI,Marcus Ericsson,Sauber Ferrari,50,+1 lap,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,18,18.0,88,HAR,Rio Haryanto,MRT Mercedes,49,+2 laps,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,NC,,14,ALO,Fernando Alonso,McLaren Honda,42,DNF,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,NC,,94,WEH,Pascal Wehrlein,MRT Mercedes,39,DNF,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,NC,,55,SAI,Carlos Sainz,Toro Rosso Ferrari,31,DNF,0.0
+2016,8,Flag of Azerbaijan Europe,19 Jun,europe,race-result,NC,,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,6,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,71,1:27:38.107,25.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,71,+5.719s,18.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,3,3.0,7,RAI,Kimi Räikkönen,Ferrari,71,+6.024s,15.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,4,4.0,6,ROS,Nico Rosberg,Mercedes,71,+26.710s,12.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,5,5.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,71,+30.981s,10.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,6,6.0,22,BUT,Jenson Button,McLaren Honda,71,+37.706s,8.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,7,7.0,8,GRO,Romain Grosjean,Haas Ferrari,71,+44.668s,6.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,8,8.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,71,+47.400s,4.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,9,9.0,77,BOT,Valtteri Bottas,Williams Mercedes,70,+1 lap,2.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,10,10.0,94,WEH,Pascal Wehrlein,MRT Mercedes,70,+1 lap,1.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,11,11.0,21,GUT,Esteban Gutierrez,Haas Ferrari,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,12,12.0,30,PAL,Jolyon Palmer,Renault,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,13,13.0,12,NAS,Felipe Nasr,Sauber Ferrari,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,14,14.0,20,MAG,Kevin Magnussen,Renault,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,15,15.0,9,ERI,Marcus Ericsson,Sauber Ferrari,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,16,16.0,88,HAR,Rio Haryanto,MRT Mercedes,70,+1 lap,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,17,17.0,11,PER,Sergio Perez,Force India Mercedes,69,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,18,18.0,14,ALO,Fernando Alonso,McLaren Honda,64,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,19,19.0,27,HUL,Nico Hulkenberg,Force India Mercedes,64,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,20,20.0,19,MAS,Felipe Massa,Williams Mercedes,63,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,26,DNF,0.0
+2016,9,Flag of Austria Austria,03 Jul,austria,race-result,NC,,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,2,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,52,1:34:55.831,25.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,52,+8.250s,18.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,3,3.0,6,ROS,Nico Rosberg,Mercedes,52,+16.911s,15.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,4,4.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,52,+26.211s,12.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,5,5.0,7,RAI,Kimi Räikkönen,Ferrari,52,+69.743s,10.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,6,6.0,11,PER,Sergio Perez,Force India Mercedes,52,+76.941s,8.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,52,+77.712s,6.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,8,8.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,52,+85.858s,4.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,9,9.0,5,VET,Sebastian Vettel,Ferrari,52,+91.654s,2.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,10,10.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,52,+92.600s,1.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,11,11.0,19,MAS,Felipe Massa,Williams Mercedes,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,12,12.0,22,BUT,Jenson Button,McLaren Honda,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,13,13.0,14,ALO,Fernando Alonso,McLaren Honda,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,14,14.0,77,BOT,Valtteri Bottas,Williams Mercedes,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,15,15.0,12,NAS,Felipe Nasr,Sauber Ferrari,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,16,16.0,21,GUT,Esteban Gutierrez,Haas Ferrari,51,+1 lap,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,17,17.0,20,MAG,Kevin Magnussen,Renault,49,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,NC,,30,PAL,Jolyon Palmer,Renault,37,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,NC,,88,HAR,Rio Haryanto,MRT Mercedes,24,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,17,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,11,DNF,0.0
+2016,10,Flag of Great Britain Great Britain,10 Jul,great-britain,race-result,NC,,94,WEH,Pascal Wehrlein,MRT Mercedes,6,DNF,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,70,1:40:30.115,25.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,70,+1.977s,18.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,3,3.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,70,+27.539s,15.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,70,+28.213s,12.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,5,5.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,70,+48.659s,10.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,70,+49.044s,8.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,7,7.0,14,ALO,Fernando Alonso,McLaren Honda,69,+1 lap,6.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,8,8.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,69,+1 lap,4.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,9,9.0,77,BOT,Valtteri Bottas,Williams Mercedes,69,+1 lap,2.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,10,10.0,27,HUL,Nico Hulkenberg,Force India Mercedes,69,+1 lap,1.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,11,11.0,11,PER,Sergio Perez,Force India Mercedes,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,12,12.0,30,PAL,Jolyon Palmer,Renault,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,13,13.0,21,GUT,Esteban Gutierrez,Haas Ferrari,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,14,14.0,8,GRO,Romain Grosjean,Haas Ferrari,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,15,15.0,20,MAG,Kevin Magnussen,Renault,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,16,16.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,17,17.0,12,NAS,Felipe Nasr,Sauber Ferrari,69,+1 lap,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,18,18.0,19,MAS,Felipe Massa,Williams Mercedes,68,+2 laps,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,19,19.0,94,WEH,Pascal Wehrlein,MRT Mercedes,68,+2 laps,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,20,20.0,9,ERI,Marcus Ericsson,Sauber Ferrari,68,+2 laps,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,21,21.0,88,HAR,Rio Haryanto,MRT Mercedes,68,+2 laps,0.0
+2016,11,Flag of Hungary Hungary,24 Jul,hungary,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,60,DNF,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,67,1:30:44.200,25.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,2,2.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,67,+6.996s,18.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,67,+13.413s,15.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,4,4.0,6,ROS,Nico Rosberg,Mercedes,67,+15.845s,12.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,67,+32.570s,10.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,67,+37.023s,8.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,67,+70.049s,6.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,8,8.0,22,BUT,Jenson Button,McLaren Honda,66,+1 lap,4.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,9,9.0,77,BOT,Valtteri Bottas,Williams Mercedes,66,+1 lap,2.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,10,10.0,11,PER,Sergio Perez,Force India Mercedes,66,+1 lap,1.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,11,11.0,21,GUT,Esteban Gutierrez,Haas Ferrari,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,12,12.0,14,ALO,Fernando Alonso,McLaren Honda,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,14,14.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,15,15.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,16,16.0,20,MAG,Kevin Magnussen,Renault,66,+1 lap,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,17,17.0,94,WEH,Pascal Wehrlein,MRT Mercedes,65,+2 laps,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,18,18.0,9,ERI,Marcus Ericsson,Sauber Ferrari,65,+2 laps,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,19,19.0,30,PAL,Jolyon Palmer,Renault,65,+2 laps,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,20,20.0,88,HAR,Rio Haryanto,MRT Mercedes,65,+2 laps,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,57,DNF,0.0
+2016,12,Flag of Germany Germany,31 Jul,germany,race-result,NC,,19,MAS,Felipe Massa,Williams Mercedes,36,DNF,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,44,1:44:51.058,25.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,2,2.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,44,+14.113s,18.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,44,+27.634s,15.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,4,4.0,27,HUL,Nico Hulkenberg,Force India Mercedes,44,+35.907s,12.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,5,5.0,11,PER,Sergio Perez,Force India Mercedes,44,+40.660s,10.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,6,6.0,5,VET,Sebastian Vettel,Ferrari,44,+45.394s,8.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,7,7.0,14,ALO,Fernando Alonso,McLaren Honda,44,+59.445s,6.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,8,8.0,77,BOT,Valtteri Bottas,Williams Mercedes,44,+60.151s,4.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,9,9.0,7,RAI,Kimi Räikkönen,Ferrari,44,+61.109s,2.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,10,10.0,19,MAS,Felipe Massa,Williams Mercedes,44,+65.873s,1.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,11,11.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,44,+71.138s,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,12,12.0,21,GUT,Esteban Gutierrez,Haas Ferrari,44,+73.877s,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,13,13.0,8,GRO,Romain Grosjean,Haas Ferrari,44,+76.474s,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,14,14.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,44,+87.097s,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,15,15.0,30,PAL,Jolyon Palmer,Renault,44,+93.165s,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,16,16.0,31,OCO,Esteban Ocon,MRT Mercedes,43,+1 lap,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,17,17.0,12,NAS,Felipe Nasr,Sauber Ferrari,43,+1 lap,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,NC,,20,MAG,Kevin Magnussen,Renault,5,DNF,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,3,DNF,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,NC,,55,SAI,Carlos Sainz,Toro Rosso Ferrari,1,DNF,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,1,DNF,0.0
+2016,13,Flag of Belgium Belgium,28 Aug,belgium,race-result,NC,,94,WEH,Pascal Wehrlein,MRT Mercedes,0,DNF,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,53,1:17:28.089,25.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,2,2.0,44,HAM,Lewis Hamilton,Mercedes,53,+15.070s,18.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,53,+20.990s,15.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,53,+27.561s,12.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,5,5.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,53,+45.295s,10.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,6,6.0,77,BOT,Valtteri Bottas,Williams Mercedes,53,+51.015s,8.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,7,7.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,53,+54.236s,6.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,53,+64.954s,4.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,9,9.0,19,MAS,Felipe Massa,Williams Mercedes,53,+65.617s,2.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,10,10.0,27,HUL,Nico Hulkenberg,Force India Mercedes,53,+78.656s,1.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,11,11.0,8,GRO,Romain Grosjean,Haas Ferrari,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,12,12.0,22,BUT,Jenson Button,McLaren Honda,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,13,13.0,21,GUT,Esteban Gutierrez,Haas Ferrari,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,14,14.0,14,ALO,Fernando Alonso,McLaren Honda,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,15,15.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,16,16.0,9,ERI,Marcus Ericsson,Sauber Ferrari,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,17,17.0,20,MAG,Kevin Magnussen,Renault,52,+1 lap,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,18,18.0,31,OCO,Esteban Ocon,MRT Mercedes,51,+2 laps,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,NC,,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,36,DNF,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,NC,,94,WEH,Pascal Wehrlein,MRT Mercedes,26,DNF,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,NC,,30,PAL,Jolyon Palmer,Renault,7,DNF,0.0
+2016,14,Flag of Italy Italy,04 Sep,italy,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,6,DNF,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,61,1:55:48.950,25.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,2,2.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,61,+0.488s,18.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,61,+8.038s,15.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,61,+10.219s,12.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,61,+27.694s,10.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,6,6.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,61,+71.197s,8.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,7,7.0,14,ALO,Fernando Alonso,McLaren Honda,61,+89.198s,6.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,61,+111.062s,4.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,9,9.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,61,+111.557s,2.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,10,10.0,20,MAG,Kevin Magnussen,Renault,61,+119.952s,1.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,11,11.0,21,GUT,Esteban Gutierrez,Haas Ferrari,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,12,12.0,19,MAS,Felipe Massa,Williams Mercedes,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,13,13.0,12,NAS,Felipe Nasr,Sauber Ferrari,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,14,14.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,15,15.0,30,PAL,Jolyon Palmer,Renault,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,16,16.0,94,WEH,Pascal Wehrlein,MRT Mercedes,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,17,17.0,9,ERI,Marcus Ericsson,Sauber Ferrari,60,+1 lap,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,18,18.0,31,OCO,Esteban Ocon,MRT Mercedes,59,+2 laps,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,43,DNF,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,NC,,77,BOT,Valtteri Bottas,Williams Mercedes,35,DNF,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,0,DNF,0.0
+2016,15,Flag of Singapore Singapore,18 Sep,singapore,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,0,DNS,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,1,1.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,56,1:37:12.776,25.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,56,+2.443s,18.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,3,3.0,6,ROS,Nico Rosberg,Mercedes,56,+25.516s,15.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,4,4.0,7,RAI,Kimi Räikkönen,Ferrari,56,+28.785s,12.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,5,5.0,77,BOT,Valtteri Bottas,Williams Mercedes,56,+61.582s,10.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,6,6.0,11,PER,Sergio Perez,Force India Mercedes,56,+63.794s,8.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,7,7.0,14,ALO,Fernando Alonso,McLaren Honda,56,+65.205s,6.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,8,8.0,27,HUL,Nico Hulkenberg,Force India Mercedes,56,+74.062s,4.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,56,+81.816s,2.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,10,10.0,30,PAL,Jolyon Palmer,Renault,56,+95.466s,1.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,11,11.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,56,+98.878s,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,12,12.0,9,ERI,Marcus Ericsson,Sauber Ferrari,55,+1 lap,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,13,13.0,19,MAS,Felipe Massa,Williams Mercedes,55,+1 lap,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,14,14.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,55,+1 lap,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,15,15.0,94,WEH,Pascal Wehrlein,MRT Mercedes,55,+1 lap,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,16,16.0,31,OCO,Esteban Ocon,MRT Mercedes,55,+1 lap,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,12,NAS,Felipe Nasr,Sauber Ferrari,46,DNF,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,44,HAM,Lewis Hamilton,Mercedes,40,DNF,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,21,GUT,Esteban Gutierrez,Haas Ferrari,39,DNF,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,20,MAG,Kevin Magnussen,Renault,17,DNF,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,7,DNF,0.0
+2016,16,Flag of Malaysia Malaysia,02 Oct,malaysia,race-result,NC,,5,VET,Sebastian Vettel,Ferrari,0,DNF,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,1,1.0,6,ROS,Nico Rosberg,Mercedes,53,1:26:43.333,25.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,2,2.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,53,+4.978s,18.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,3,3.0,44,HAM,Lewis Hamilton,Mercedes,53,+5.776s,15.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,53,+20.269s,12.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,5,5.0,7,RAI,Kimi Räikkönen,Ferrari,53,+28.370s,10.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,6,6.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,53,+33.941s,8.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,7,7.0,11,PER,Sergio Perez,Force India Mercedes,53,+57.495s,6.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,8,8.0,27,HUL,Nico Hulkenberg,Force India Mercedes,53,+59.177s,4.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,9,9.0,19,MAS,Felipe Massa,Williams Mercedes,53,+97.763s,2.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,10,10.0,77,BOT,Valtteri Bottas,Williams Mercedes,53,+98.323s,1.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,11,11.0,8,GRO,Romain Grosjean,Haas Ferrari,53,+99.254s,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,12,12.0,30,PAL,Jolyon Palmer,Renault,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,13,13.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,14,14.0,20,MAG,Kevin Magnussen,Renault,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,15,15.0,9,ERI,Marcus Ericsson,Sauber Ferrari,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,16,16.0,14,ALO,Fernando Alonso,McLaren Honda,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,17,17.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,18,18.0,22,BUT,Jenson Button,McLaren Honda,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,19,19.0,12,NAS,Felipe Nasr,Sauber Ferrari,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,20,20.0,21,GUT,Esteban Gutierrez,Haas Ferrari,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,21,21.0,31,OCO,Esteban Ocon,MRT Mercedes,52,+1 lap,0.0
+2016,17,Flag of Japan Japan,09 Oct,japan,race-result,22,22.0,94,WEH,Pascal Wehrlein,MRT Mercedes,52,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,56,1:38:12.618,25.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,56,+4.520s,18.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,3,3.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,56,+19.692s,15.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,4,4.0,5,VET,Sebastian Vettel,Ferrari,56,+43.134s,12.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,5,5.0,14,ALO,Fernando Alonso,McLaren Honda,56,+93.953s,10.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,6,6.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,56,+96.124s,8.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,7,7.0,19,MAS,Felipe Massa,Williams Mercedes,55,+1 lap,6.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,55,+1 lap,4.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,9,9.0,22,BUT,Jenson Button,McLaren Honda,55,+1 lap,2.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,10,10.0,8,GRO,Romain Grosjean,Haas Ferrari,55,+1 lap,1.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,11,11.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,12,12.0,20,MAG,Kevin Magnussen,Renault,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,13,13.0,30,PAL,Jolyon Palmer,Renault,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,14,14.0,9,ERI,Marcus Ericsson,Sauber Ferrari,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,15,15.0,12,NAS,Felipe Nasr,Sauber Ferrari,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,16,16.0,77,BOT,Valtteri Bottas,Williams Mercedes,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,17,17.0,94,WEH,Pascal Wehrlein,MRT Mercedes,55,+1 lap,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,18,18.0,31,OCO,Esteban Ocon,MRT Mercedes,54,+2 laps,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,38,DNF,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,NC,,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,28,DNF,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,NC,,21,GUT,Esteban Gutierrez,Haas Ferrari,16,DNF,0.0
+2016,18,Flag of United States of America United States,23 Oct,united-states,race-result,NC,,27,HUL,Nico Hulkenberg,Force India Mercedes,1,DNF,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,71,1:40:31.402,25.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,71,+8.354s,18.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,3,3.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,71,+20.858s,15.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,71,+21.323s,12.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,71,+27.313s,10.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,71,+49.376s,8.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,71,+58.891s,6.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,8,8.0,77,BOT,Valtteri Bottas,Williams Mercedes,71,+65.612s,4.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,9,9.0,19,MAS,Felipe Massa,Williams Mercedes,71,+76.206s,2.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,10,10.0,11,PER,Sergio Perez,Force India Mercedes,71,+76.798s,1.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,11,11.0,9,ERI,Marcus Ericsson,Sauber Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,12,12.0,22,BUT,Jenson Button,McLaren Honda,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,13,13.0,14,ALO,Fernando Alonso,McLaren Honda,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,14,14.0,30,PAL,Jolyon Palmer,Renault,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,15,15.0,12,NAS,Felipe Nasr,Sauber Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,16,16.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,17,17.0,20,MAG,Kevin Magnussen,Renault,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,18,18.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,19,19.0,21,GUT,Esteban Gutierrez,Haas Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,20,20.0,8,GRO,Romain Grosjean,Haas Ferrari,70,+1 lap,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,21,21.0,31,OCO,Esteban Ocon,MRT Mercedes,69,+2 laps,0.0
+2016,19,Flag of Mexico Mexico,30 Oct,mexico,race-result,NC,,94,WEH,Pascal Wehrlein,MRT Mercedes,0,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,71,3:01:01.335,25.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,71,+11.455s,18.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,3,3.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,71,+21.481s,15.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,4,4.0,11,PER,Sergio Perez,Force India Mercedes,71,+25.346s,12.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,5,5.0,5,VET,Sebastian Vettel,Ferrari,71,+26.334s,10.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,6,6.0,55,SAI,Carlos Sainz,Toro Rosso Ferrari,71,+29.160s,8.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,71,+29.827s,6.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,8,8.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,71,+30.486s,4.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,9,9.0,12,NAS,Felipe Nasr,Sauber Ferrari,71,+42.620s,2.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,10,10.0,14,ALO,Fernando Alonso,McLaren Honda,71,+44.432s,1.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,11,11.0,77,BOT,Valtteri Bottas,Williams Mercedes,71,+45.292s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,12,12.0,31,OCO,Esteban Ocon,MRT Mercedes,71,+45.809s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,13,13.0,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,71,+51.192s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,14,14.0,20,MAG,Kevin Magnussen,Renault,71,+51.555s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,15,15.0,94,WEH,Pascal Wehrlein,MRT Mercedes,71,+60.498s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,16,16.0,22,BUT,Jenson Button,McLaren Honda,71,+81.994s,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,21,GUT,Esteban Gutierrez,Haas Ferrari,60,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,19,MAS,Felipe Massa,Williams Mercedes,46,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,30,PAL,Jolyon Palmer,Renault,20,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,7,RAI,Kimi Räikkönen,Ferrari,19,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,9,ERI,Marcus Ericsson,Sauber Ferrari,11,DNF,0.0
+2016,20,Flag of Brazil Brazil,13 Nov,brazil,race-result,NC,,8,GRO,Romain Grosjean,Haas Ferrari,0,DNS,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,1,1.0,44,HAM,Lewis Hamilton,Mercedes,55,1:38:04.013,25.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,2,2.0,6,ROS,Nico Rosberg,Mercedes,55,+0.439s,18.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,3,3.0,5,VET,Sebastian Vettel,Ferrari,55,+0.843s,15.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,4,4.0,33,VER,Max Verstappen,Red Bull Racing TAG Heuer,55,+1.685s,12.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,5,5.0,3,RIC,Daniel Ricciardo,Red Bull Racing TAG Heuer,55,+5.315s,10.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,6,6.0,7,RAI,Kimi Räikkönen,Ferrari,55,+18.816s,8.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,7,7.0,27,HUL,Nico Hulkenberg,Force India Mercedes,55,+50.114s,6.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,8,8.0,11,PER,Sergio Perez,Force India Mercedes,55,+58.776s,4.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,9,9.0,19,MAS,Felipe Massa,Williams Mercedes,55,+59.436s,2.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,10,10.0,14,ALO,Fernando Alonso,McLaren Honda,55,+59.896s,1.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,11,11.0,8,GRO,Romain Grosjean,Haas Ferrari,55,+76.777s,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,12,12.0,21,GUT,Esteban Gutierrez,Haas Ferrari,55,+95.113s,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,13,13.0,31,OCO,Esteban Ocon,MRT Mercedes,54,+1 lap,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,14,14.0,94,WEH,Pascal Wehrlein,MRT Mercedes,54,+1 lap,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,15,15.0,9,ERI,Marcus Ericsson,Sauber Ferrari,54,+1 lap,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,16,16.0,12,NAS,Felipe Nasr,Sauber Ferrari,54,+1 lap,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,17,17.0,30,PAL,Jolyon Palmer,Renault,54,+1 lap,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,NC,,55,SAI,Carlos Sainz,Toro Rosso Ferrari,41,DNF,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,NC,,26,KVY,Daniil Kvyat,Toro Rosso Ferrari,14,DNF,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,NC,,22,BUT,Jenson Button,McLaren Honda,12,DNF,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,NC,,77,BOT,Valtteri Bottas,Williams Mercedes,6,DNF,0.0
+2016,21,Flag of United Arab Emirates Abu Dhabi,27 Nov,abu-dhabi,race-result,NC,,20,MAG,Kevin Magnussen,Renault,5,DNF,0.0
